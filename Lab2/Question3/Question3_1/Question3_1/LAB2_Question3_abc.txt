@@ -1,0 +1,161 @@
+16:49:20:011 -> 
+16:49:20:011 -> Q3 experiment 1: (a) T1>T2>T3, run to completion (co-operative, mutex)
+16:49:20:016 -> priorities T1/T2/T3 = 3/2/1  loops/ms=3999
+16:49:20:019 -> build: Nov 26 2026 16:40:36  (fw v3: noinline wait + hand-off check)
+16:49:20:025 -> status 0 tick=0 on_ms=0 off_ms=0 on_max=0 t2_lat=0 t2_max=0
+16:49:21:531 -> status 1 tick=1501 on_ms=0 off_ms=1000 on_max=0 t2_lat=496 t2_max=496
+16:49:22:541 -> status 2 tick=2511 on_ms=0 off_ms=2009 on_max=0 t2_lat=4 t2_max=496
+16:49:23:551 -> status 3 tick=3521 on_ms=0 off_ms=3019 on_max=0 t2_lat=4 t2_max=496
+16:49:24:560 -> status 4 tick=4531 on_ms=0 off_ms=4029 on_max=0 t2_lat=4 t2_max=496
+16:49:25:572 -> status 5 tick=5541 on_ms=0 off_ms=5039 on_max=0 t2_lat=4 t2_max=496
+16:49:26:579 -> status 6 tick=6550 on_ms=0 off_ms=6049 on_max=0 t2_lat=3 t2_max=496
+16:49:27:588 -> status 7 tick=7560 on_ms=0 off_ms=7058 on_max=0 t2_lat=4 t2_max=496
+16:49:28:597 -> status 8 tick=8570 on_ms=0 off_ms=8068 on_max=0 t2_lat=4 t2_max=496
+16:49:29:607 -> status 9 tick=9580 on_ms=0 off_ms=9078 on_max=0 t2_lat=4 t2_max=496
+16:49:30:616 -> status 10 tick=10590 on_ms=0 off_ms=10088 on_max=0 t2_lat=4 t2_max=496
+16:49:31:626 -> status 11 tick=11600 on_ms=0 off_ms=11098 on_max=0 t2_lat=4 t2_max=496
+16:49:32:636 -> status 12 tick=12610 on_ms=0 off_ms=12108 on_max=0 t2_lat=4 t2_max=496
+16:49:33:647 -> status 13 tick=13620 on_ms=0 off_ms=13118 on_max=0 t2_lat=4 t2_max=496
+16:49:34:657 -> status 14 tick=14630 on_ms=0 off_ms=14128 on_max=0 t2_lat=4 t2_max=496
+16:49:35:666 -> status 15 tick=15640 on_ms=0 off_ms=15138 on_max=0 t2_lat=4 t2_max=496
+16:49:36:676 -> status 16 tick=16650 on_ms=0 off_ms=16148 on_max=0 t2_lat=4 t2_max=496
+16:49:37:686 -> status 17 tick=17660 on_ms=0 off_ms=17158 on_max=0 t2_lat=4 t2_max=496
+16:49:38:696 -> status 18 tick=18670 on_ms=0 off_ms=18168 on_max=0 t2_lat=4 t2_max=496
+16:49:39:706 -> status 19 tick=19680 on_ms=0 off_ms=19178 on_max=0 t2_lat=4 t2_max=496
+16:49:40:716 -> status 20 tick=20690 on_ms=0 off_ms=20188 on_max=0 t2_lat=4 t2_max=496
+16:49:41:729 -> status 21 tick=21700 on_ms=0 off_ms=21198 on_max=0 t2_lat=4 t2_max=496
+16:49:42:735 -> status 22 tick=22710 on_ms=0 off_ms=22208 on_max=0 t2_lat=4 t2_max=496
+16:49:43:747 -> status 23 tick=23720 on_ms=0 off_ms=23218 on_max=0 t2_lat=4 t2_max=496
+16:49:44:755 -> status 24 tick=24730 on_ms=0 off_ms=24228 on_max=0 t2_lat=4 t2_max=496
+16:49:45:767 -> status 25 tick=25740 on_ms=0 off_ms=25238 on_max=0 t2_lat=4 t2_max=496
+16:49:46:777 -> status 26 tick=26750 on_ms=0 off_ms=26248 on_max=0 t2_lat=4 t2_max=496
+16:49:47:786 -> status 27 tick=27760 on_ms=0 off_ms=27258 on_max=0 t2_lat=4 t2_max=496
+16:49:48:796 -> status 28 tick=28770 on_ms=0 off_ms=28268 on_max=0 t2_lat=4 t2_max=496
+16:49:49:806 -> status 29 tick=29780 on_ms=0 off_ms=29278 on_max=0 t2_lat=4 t2_max=496
+16:49:50:816 -> status 30 tick=30790 on_ms=0 off_ms=30288 on_max=0 t2_lat=4 t2_max=496
+16:49:51:826 -> status 31 tick=31800 on_ms=0 off_ms=31298 on_max=0 t2_lat=4 t2_max=496
+16:49:52:836 -> status 32 tick=32810 on_ms=0 off_ms=32308 on_max=0 t2_lat=4 t2_max=496
+16:49:53:848 -> status 33 tick=33820 on_ms=0 off_ms=33318 on_max=0 t2_lat=4 t2_max=496
+16:49:54:857 -> status 34 tick=34830 on_ms=0 off_ms=34328 on_max=0 t2_lat=4 t2_max=496
+16:49:55:866 -> status 35 tick=35840 on_ms=0 off_ms=35338 on_max=0 t2_lat=4 t2_max=496
+16:49:56:876 -> status 36 tick=36850 on_ms=0 off_ms=36348 on_max=0 t2_lat=4 t2_max=496
+16:49:57:886 -> status 37 tick=37860 on_ms=0 off_ms=37358 on_max=0 t2_lat=4 t2_max=496
+16:49:58:895 -> status 38 tick=38870 on_ms=0 off_ms=38368 on_max=0 t2_lat=4 t2_max=496
+16:49:59:906 -> status 39 tick=39880 on_ms=0 off_ms=39378 on_max=0 t2_lat=4 t2_max=496
+16:50:00:915 -> status 40 tick=40890 on_ms=0 off_ms=40388 on_max=0 t2_lat=4 t2_max=496
+16:50:01:925 -> status 41 tick=41900 on_ms=0 off_ms=41398 on_max=0 t2_lat=4 t2_max=496
+16:50:02:936 -> status 42 tick=42910 on_ms=0 off_ms=42408 on_max=0 t2_lat=4 t2_max=496
+16:50:03:947 -> status 43 tick=43920 on_ms=0 off_ms=43418 on_max=0 t2_lat=4 t2_max=496
+16:50:04:957 -> status 44 tick=44930 on_ms=0 off_ms=44428 on_max=0 t2_lat=4 t2_max=496
+16:50:32:500 -> 
+16:50:32:500 -> Q3 experiment 1: (a) T1>T2>T3, run to completion (co-operative, mutex)
+16:50:32:505 -> priorities T1/T2/T3 = 3/2/1  loops/ms=3999
+16:50:32:506 -> build: Nov 26 2026 16:40:36  (fw v3: noinline wait + hand-off check)
+16:50:32:513 -> status 0 tick=0 on_ms=0 off_ms=0 on_max=0 t2_lat=0 t2_max=0
+16:50:34:017 -> status 1 tick=1501 on_ms=0 off_ms=1000 on_max=0 t2_lat=496 t2_max=496
+16:50:35:027 -> status 2 tick=2511 on_ms=0 off_ms=2009 on_max=0 t2_lat=4 t2_max=496
+16:50:36:036 -> status 3 tick=3521 on_ms=0 off_ms=3019 on_max=0 t2_lat=4 t2_max=496
+16:50:37:578 -> 
+16:50:37:578 -> Q3 experiment 1: (a) T1>T2>T3, run to completion (co-operative, mutex)
+16:50:37:582 -> priorities T1/T2/T3 = 3/2/1  loops/ms=3999
+16:50:37:586 -> build: Nov 26 2026 16:40:36  (fw v3: noinline wait + hand-off check)
+16:50:37:591 -> status 0 tick=0 on_ms=0 off_ms=0 on_max=0 t2_lat=0 t2_max=0
+16:50:39:095 -> status 1 tick=1501 on_ms=0 off_ms=1000 on_max=0 t2_lat=496 t2_max=496
+16:50:40:107 -> status 2 tick=2511 on_ms=0 off_ms=2009 on_max=0 t2_lat=4 t2_max=496
+16:50:41:115 -> status 3 tick=3521 on_ms=0 off_ms=3019 on_max=0 t2_lat=4 t2_max=496
+16:50:42:126 -> status 4 tick=4531 on_ms=0 off_ms=4029 on_max=0 t2_lat=4 t2_max=496
+---- Sent hex encoded message: "03" ----
+---- Sent hex encoded message: "03" ----
+16:51:54:373 -> 
+16:51:54:373 -> Q3 experiment 2: (b) T1>T2>T3, preemptive, NO inheritance (binary semaphore)
+16:51:54:378 -> priorities T1/T2/T3 = 3/2/1  loops/ms=3999
+16:51:54:381 -> build: Nov 26 2026 16:43:53  (fw v3: noinline wait + hand-off check)
+16:51:54:389 -> status 0 tick=0 on_ms=0 off_ms=0 on_max=0 t2_lat=0 t2_max=0
+16:51:55:396 -> status 1 tick=1005 on_ms=0 off_ms=1000 on_max=0 t2_lat=0 t2_max=0
+16:51:56:400 -> status 2 tick=2010 on_ms=508 off_ms=1000 on_max=508 t2_lat=0 t2_max=0
+16:51:57:407 -> status 3 tick=3016 on_ms=502 off_ms=1000 on_max=508 t2_lat=0 t2_max=0
+16:51:58:413 -> status 4 tick=4022 on_ms=502 off_ms=1000 on_max=508 t2_lat=0 t2_max=0
+16:51:59:419 -> status 5 tick=5028 on_ms=508 off_ms=1000 on_max=508 t2_lat=0 t2_max=0
+16:52:00:423 -> status 6 tick=6034 on_ms=502 off_ms=1000 on_max=508 t2_lat=0 t2_max=0
+16:52:01:431 -> status 7 tick=7040 on_ms=502 off_ms=1000 on_max=508 t2_lat=0 t2_max=0
+16:52:02:436 -> status 8 tick=8046 on_ms=508 off_ms=1000 on_max=508 t2_lat=0 t2_max=0
+16:52:03:442 -> status 9 tick=9052 on_ms=502 off_ms=1000 on_max=508 t2_lat=0 t2_max=0
+16:52:04:449 -> status 10 tick=10058 on_ms=502 off_ms=1000 on_max=508 t2_lat=0 t2_max=0
+16:52:05:454 -> status 11 tick=11064 on_ms=508 off_ms=1000 on_max=508 t2_lat=0 t2_max=0
+16:52:06:459 -> status 12 tick=12070 on_ms=502 off_ms=1000 on_max=508 t2_lat=0 t2_max=0
+16:52:07:466 -> status 13 tick=13076 on_ms=502 off_ms=1000 on_max=508 t2_lat=0 t2_max=0
+16:52:08:470 -> status 14 tick=14082 on_ms=508 off_ms=1000 on_max=508 t2_lat=0 t2_max=0
+16:52:09:478 -> status 15 tick=15088 on_ms=502 off_ms=1000 on_max=508 t2_lat=0 t2_max=0
+16:52:10:484 -> status 16 tick=16094 on_ms=502 off_ms=1000 on_max=508 t2_lat=0 t2_max=0
+16:52:11:489 -> status 17 tick=17100 on_ms=508 off_ms=1000 on_max=508 t2_lat=0 t2_max=0
+16:52:12:497 -> status 18 tick=18106 on_ms=502 off_ms=1000 on_max=508 t2_lat=0 t2_max=0
+16:52:13:499 -> status 19 tick=19112 on_ms=502 off_ms=1000 on_max=508 t2_lat=0 t2_max=0
+16:52:14:505 -> status 20 tick=20118 on_ms=508 off_ms=1000 on_max=508 t2_lat=0 t2_max=0
+16:52:15:513 -> status 21 tick=21124 on_ms=502 off_ms=1000 on_max=508 t2_lat=0 t2_max=0
+16:52:16:520 -> status 22 tick=22130 on_ms=502 off_ms=1000 on_max=508 t2_lat=0 t2_max=0
+16:52:17:524 -> status 23 tick=23136 on_ms=508 off_ms=1000 on_max=508 t2_lat=0 t2_max=0
+16:52:18:532 -> status 24 tick=24142 on_ms=502 off_ms=1000 on_max=508 t2_lat=0 t2_max=0
+16:52:19:536 -> status 25 tick=25148 on_ms=502 off_ms=1000 on_max=508 t2_lat=0 t2_max=0
+16:52:20:542 -> status 26 tick=26154 on_ms=508 off_ms=1000 on_max=508 t2_lat=0 t2_max=0
+16:52:21:548 -> status 27 tick=27160 on_ms=502 off_ms=1000 on_max=508 t2_lat=0 t2_max=0
+16:52:22:553 -> status 28 tick=28166 on_ms=502 off_ms=1000 on_max=508 t2_lat=0 t2_max=0
+16:52:23:560 -> status 29 tick=29172 on_ms=508 off_ms=1000 on_max=508 t2_lat=0 t2_max=0
+16:52:24:567 -> status 30 tick=30178 on_ms=502 off_ms=1000 on_max=508 t2_lat=0 t2_max=0
+16:52:25:571 -> status 31 tick=31184 on_ms=502 off_ms=1000 on_max=508 t2_lat=0 t2_max=0
+16:52:26:578 -> status 32 tick=32190 on_ms=508 off_ms=1000 on_max=508 t2_lat=0 t2_max=0
+16:52:27:583 -> status 33 tick=33196 on_ms=502 off_ms=1000 on_max=508 t2_lat=0 t2_max=0
+16:52:28:590 -> status 34 tick=34202 on_ms=502 off_ms=1000 on_max=508 t2_lat=0 t2_max=0
+16:52:29:594 -> status 35 tick=35208 on_ms=508 off_ms=1000 on_max=508 t2_lat=0 t2_max=0
+16:52:30:601 -> status 36 tick=36214 on_ms=502 off_ms=1000 on_max=508 t2_lat=0 t2_max=0
+16:52:31:607 -> status 37 tick=37220 on_ms=502 off_ms=1000 on_max=508 t2_lat=0 t2_max=0
+16:52:32:611 -> status 38 tick=38226 on_ms=508 off_ms=1000 on_max=508 t2_lat=0 t2_max=0
+16:52:33:617 -> status 39 tick=39232 on_ms=502 off_ms=1000 on_max=508 t2_lat=0 t2_max=0
+16:52:34:623 -> status 40 tick=40238 on_ms=502 off_ms=1000 on_max=508 t2_lat=0 t2_max=0
+16:52:35:638 -> status 41 tick=41244 on_ms=508 off_ms=1000 on_max=508 t2_lat=0 t2_max=0
+16:52:36:635 -> status 42 tick=42250 on_ms=502 off_ms=1000 on_max=508 t2_lat=0 t2_max=0
+16:52:37:641 -> status 43 tick=43256 on_ms=502 off_ms=1000 on_max=508 t2_lat=0 t2_max=0
+16:52:38:647 -> status 44 tick=44262 on_ms=508 off_ms=1000 on_max=508 t2_lat=0 t2_max=0
+16:52:39:652 -> status 45 tick=45268 on_ms=502 off_ms=1000 on_max=508 t2_lat=0 t2_max=0
+16:52:40:659 -> status 46 tick=46274 on_ms=502 off_ms=1000 on_max=508 t2_lat=0 t2_max=0
+16:53:10:906 -> 
+16:53:10:906 -> Q3 experiment 3: (c) T1>T2>T3, preemptive, priority inheritance (mutex)
+16:53:10:914 -> priorities T1/T2/T3 = 3/2/1  loops/ms=3999
+16:53:10:916 -> build: Nov 26 2026 16:52:54  (fw v3: noinline wait + hand-off check)
+16:53:10:919 -> status 0 tick=0 on_ms=0 off_ms=0 on_max=0 t2_lat=0 t2_max=0
+16:53:12:425 -> status 1 tick=1502 on_ms=502 off_ms=1000 on_max=502 t2_lat=497 t2_max=497
+16:53:13:926 -> status 2 tick=3004 on_ms=502 off_ms=1000 on_max=502 t2_lat=496 t2_max=497
+16:53:15:427 -> status 3 tick=4506 on_ms=502 off_ms=1000 on_max=502 t2_lat=496 t2_max=497
+16:53:16:930 -> status 4 tick=6008 on_ms=502 off_ms=1000 on_max=502 t2_lat=496 t2_max=497
+16:53:18:432 -> status 5 tick=7510 on_ms=502 off_ms=1000 on_max=502 t2_lat=496 t2_max=497
+16:53:19:934 -> status 6 tick=9012 on_ms=502 off_ms=1000 on_max=502 t2_lat=496 t2_max=497
+16:53:21:436 -> status 7 tick=10514 on_ms=502 off_ms=1000 on_max=502 t2_lat=496 t2_max=497
+16:53:22:937 -> status 8 tick=12016 on_ms=502 off_ms=1000 on_max=502 t2_lat=496 t2_max=497
+16:53:24:438 -> status 9 tick=13518 on_ms=502 off_ms=1000 on_max=502 t2_lat=496 t2_max=497
+16:53:25:942 -> status 10 tick=15020 on_ms=502 off_ms=1000 on_max=502 t2_lat=496 t2_max=497
+16:53:27:443 -> status 11 tick=16522 on_ms=502 off_ms=1000 on_max=502 t2_lat=496 t2_max=497
+16:53:28:946 -> status 12 tick=18024 on_ms=502 off_ms=1000 on_max=502 t2_lat=496 t2_max=497
+16:53:30:446 -> status 13 tick=19526 on_ms=502 off_ms=1000 on_max=502 t2_lat=496 t2_max=497
+16:53:31:949 -> status 14 tick=21028 on_ms=502 off_ms=1000 on_max=502 t2_lat=496 t2_max=497
+16:53:33:451 -> status 15 tick=22530 on_ms=502 off_ms=1000 on_max=502 t2_lat=496 t2_max=497
+16:53:34:952 -> status 16 tick=24032 on_ms=502 off_ms=1000 on_max=502 t2_lat=496 t2_max=497
+16:53:36:453 -> status 17 tick=25534 on_ms=502 off_ms=1000 on_max=502 t2_lat=496 t2_max=497
+16:53:37:957 -> status 18 tick=27036 on_ms=502 off_ms=1000 on_max=502 t2_lat=496 t2_max=497
+16:53:39:457 -> status 19 tick=28538 on_ms=502 off_ms=1000 on_max=502 t2_lat=496 t2_max=497
+16:53:40:961 -> status 20 tick=30040 on_ms=502 off_ms=1000 on_max=502 t2_lat=496 t2_max=497
+16:53:42:461 -> status 21 tick=31542 on_ms=502 off_ms=1000 on_max=502 t2_lat=496 t2_max=497
+16:53:43:963 -> status 22 tick=33044 on_ms=502 off_ms=1000 on_max=502 t2_lat=496 t2_max=497
+16:53:45:465 -> status 23 tick=34546 on_ms=502 off_ms=1000 on_max=502 t2_lat=496 t2_max=497
+16:53:46:967 -> status 24 tick=36048 on_ms=502 off_ms=1000 on_max=502 t2_lat=496 t2_max=497
+16:53:48:467 -> status 25 tick=37550 on_ms=502 off_ms=1000 on_max=502 t2_lat=496 t2_max=497
+16:53:49:970 -> status 26 tick=39052 on_ms=502 off_ms=1000 on_max=502 t2_lat=496 t2_max=497
+16:53:51:474 -> status 27 tick=40554 on_ms=502 off_ms=1000 on_max=502 t2_lat=496 t2_max=497
+16:53:52:974 -> status 28 tick=42056 on_ms=502 off_ms=1000 on_max=502 t2_lat=496 t2_max=497
+16:53:54:475 -> status 29 tick=43558 on_ms=502 off_ms=1000 on_max=502 t2_lat=496 t2_max=497
+16:53:55:978 -> status 30 tick=45060 on_ms=502 off_ms=1000 on_max=502 t2_lat=496 t2_max=497
+16:53:57:479 -> status 31 tick=46562 on_ms=502 off_ms=1000 on_max=502 t2_lat=496 t2_max=497
+16:53:58:983 -> status 32 tick=48064 on_ms=502 off_ms=1000 on_max=502 t2_lat=496 t2_max=497
+16:54:00:483 -> status 33 tick=49566 on_ms=502 off_ms=1000 on_max=502 t2_lat=496 t2_max=497
+16:54:01:985 -> status 34 tick=51068 on_ms=502 off_ms=1000 on_max=502 t2_lat=496 t2_max=497
+16:54:03:489 -> status 35 tick=52570 on_ms=502 off_ms=1000 on_max=502 t2_lat=496 t2_max=497
+16:54:04:988 -> status 36 tick=54072 on_ms=502 off_ms=1000 on_max=502 t2_lat=496 t2_max=497
+16:54:06:490 -> status 37 tick=55574 on_ms=502 off_ms=1000 on_max=502 t2_lat=496 t2_max=497
