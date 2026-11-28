@@ -1,0 +1,942 @@
+Case 2 (all distinct): 3 / 2 / 1
+IPC_QUEUE
+
+17:10:03:424 -> Q5 IPC=MESSAGE QUEUE | priorities T1=3 T2=2 T3=1 | preempt=1 | calChunks=109
+17:10:04:990 -> cycle 0 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@100 OFF@952
+17:10:04:995 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:10:05:001 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:10:05:016 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:10:06:991 -> cycle 1 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@2100 OFF@2952
+17:10:06:998 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:10:07:001 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:10:07:006 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:10:08:992 -> cycle 2 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@4100 OFF@4952
+17:10:08:996 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:10:09:001 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:10:09:006 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:10:10:989 -> cycle 3 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@6100 OFF@6952
+17:10:10:995 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:10:11:000 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:10:11:005 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:10:12:989 -> cycle 4 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@8100 OFF@8952
+17:10:12:994 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:10:12:999 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:10:13:006 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:10:14:992 -> cycle 5 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@10100 OFF@10952
+17:10:14:995 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:10:15:000 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:10:15:008 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:10:16:988 -> cycle 6 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@12100 OFF@12952
+17:10:16:993 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:10:17:000 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:10:17:006 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:10:18:989 -> cycle 7 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@14100 OFF@14952
+17:10:18:996 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:10:18:999 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:10:19:004 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:10:20:988 -> cycle 8 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@16100 OFF@16952
+17:10:20:993 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:10:20:999 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:10:21:004 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:10:22:988 -> cycle 9 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@18100 OFF@18952
+17:10:22:993 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:10:22:998 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:10:23:004 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:10:24:987 -> cycle 10 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@20100 OFF@20952
+17:10:24:992 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:10:24:998 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:10:25:004 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:10:26:988 -> cycle 11 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@22100 OFF@22952
+17:10:26:993 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:10:26:998 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:10:27:003 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:10:28:988 -> cycle 12 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@24100 OFF@24952
+17:10:28:994 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:10:29:000 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:10:29:003 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:10:30:986 -> cycle 13 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@26100 OFF@26952
+17:10:30:992 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:10:30:999 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:10:31:003 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:10:32:986 -> cycle 14 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@28100 OFF@28952
+17:10:32:992 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:10:32:997 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:10:33:002 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:10:34:986 -> cycle 15 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@30100 OFF@30952
+17:10:34:994 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:10:34:997 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:10:35:002 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:10:36:988 -> cycle 16 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@32100 OFF@32952
+17:10:37:007 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:10:37:012 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:10:37:012 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:10:38:987 -> cycle 17 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@34100 OFF@34952
+17:10:38:994 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:10:38:996 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:10:39:002 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:10:40:986 -> cycle 18 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@36100 OFF@36952
+17:10:40:990 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:10:40:996 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:10:41:001 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:10:42:985 -> cycle 19 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@38100 OFF@38952
+17:10:42:990 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:10:42:996 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:10:43:001 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:10:44:986 -> cycle 20 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@40100 OFF@40952
+17:10:44:993 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:10:44:998 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:10:45:002 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:10:46:986 -> cycle 21 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@42100 OFF@42952
+17:10:46:991 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:10:46:995 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:10:47:000 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:10:48:986 -> cycle 22 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@44100 OFF@44952
+17:10:48:991 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:10:48:999 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:10:49:001 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:10:50:984 -> cycle 23 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@46100 OFF@46952
+17:10:50:989 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:10:50:996 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:10:51:000 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:10:52:987 -> cycle 24 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@48100 OFF@48952
+17:10:52:993 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:10:52:996 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:10:53:000 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:10:54:985 -> cycle 25 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@50100 OFF@50952
+17:10:54:996 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:10:54:998 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:10:55:000 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:10:56:983 -> cycle 26 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@52100 OFF@52952
+17:10:56:989 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:10:56:994 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:10:57:000 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:10:58:983 -> cycle 27 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@54100 OFF@54952
+17:10:58:988 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:10:58:994 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:10:58:999 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:11:00:986 -> cycle 28 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@56100 OFF@56952
+17:11:00:992 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:11:00:993 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:11:00:999 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:11:02:986 -> cycle 29 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@58100 OFF@58952
+17:11:02:989 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:11:02:994 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:11:02:999 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:11:04:984 -> cycle 30 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@60100 OFF@60952
+17:11:04:989 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:11:04:993 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:11:04:998 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:11:06:983 -> cycle 31 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@62100 OFF@62952
+17:11:06:987 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:11:06:993 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:11:06:998 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:11:08:983 -> cycle 32 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@64100 OFF@64952
+17:11:08:988 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:11:08:992 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:11:08:998 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:11:10:982 -> cycle 33 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@66100 OFF@66952
+17:11:10:988 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:11:10:992 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:11:10:998 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:11:12:996 -> cycle 34 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@68100 OFF@68952
+17:11:12:996 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:11:12:996 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:11:12:998 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:11:14:982 -> cycle 35 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@70100 OFF@70952
+17:11:14:987 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:11:14:992 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:11:14:997 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:11:16:983 -> cycle 36 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@72100 OFF@72952
+17:11:16:988 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:11:16:992 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:11:16:998 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:11:18:982 -> cycle 37 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@74100 OFF@74952
+17:11:18:989 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:11:18:993 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:11:18:997 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:11:20:980 -> cycle 38 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@76100 OFF@76952
+17:11:20:989 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:11:20:991 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:11:20:997 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:11:22:982 -> cycle 39 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@78100 OFF@78952
+17:11:22:987 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:11:22:992 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:11:22:996 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:11:24:981 -> cycle 40 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@80100 OFF@80952
+17:11:24:987 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:11:24:992 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:11:24:997 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:11:26:981 -> cycle 41 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@82100 OFF@82952
+17:11:26:988 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:11:26:993 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:11:26:997 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:11:28:982 -> cycle 42 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@84100 OFF@84952
+17:11:28:988 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:11:28:994 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:11:28:996 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:11:30:980 -> cycle 43 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@86100 OFF@86952
+17:11:30:989 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:11:30:994 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:11:30:998 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:11:32:982 -> cycle 44 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@88100 OFF@88952
+17:11:32:988 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:11:32:990 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:11:32:996 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:11:34:979 -> cycle 45 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@90100 OFF@90952
+17:11:34:984 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:11:34:989 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:11:34:997 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:11:36:981 -> cycle 46 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@92100 OFF@92952
+17:11:36:990 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:11:36:990 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:11:36:995 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:11:38:979 -> cycle 47 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@94100 OFF@94952
+17:11:38:985 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:11:38:990 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:11:38:994 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:11:40:979 -> cycle 48 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@96100 OFF@96952
+17:11:40:983 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:11:40:988 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:11:40:994 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:11:42:978 -> cycle 49 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@98100 OFF@98952
+17:11:42:983 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:11:42:988 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:11:42:994 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:11:45:401 -> cycle 50 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@100100 OFF@100952
+17:11:45:401 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:11:45:401 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:11:45:401 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:11:46:981 -> cycle 51 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@102100 OFF@102952
+17:11:46:988 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:11:46:990 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:11:46:995 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:11:48:979 -> cycle 52 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@104100 OFF@104952
+17:11:48:983 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:11:48:989 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:11:48:994 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:11:50:978 -> cycle 53 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@106100 OFF@106952
+17:11:50:983 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:11:50:989 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:11:50:994 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:11:52:977 -> cycle 54 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@108100 OFF@108952
+17:11:52:983 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:11:52:988 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:11:52:993 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:11:54:977 -> cycle 55 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@110100 OFF@110952
+17:11:54:981 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:11:54:987 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:11:54:992 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:11:56:976 -> cycle 56 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@112100 OFF@112952
+17:11:56:981 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:11:56:986 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:11:56:992 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:11:58:975 -> cycle 57 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@114100 OFF@114952
+17:11:58:982 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:11:58:987 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:11:58:992 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:12:00:975 -> cycle 58 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@116100 OFF@116952
+17:12:00:981 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:12:00:987 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:12:00:991 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:12:02:980 -> cycle 59 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@118100 OFF@118952
+17:12:02:982 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:12:02:987 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:12:02:995 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:12:04:976 -> cycle 60 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@120100 OFF@120952
+17:12:04:981 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:12:04:988 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:12:04:991 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:12:06:975 -> cycle 61 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@122100 OFF@122952
+17:12:06:986 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:12:06:987 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:12:06:993 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:12:08:978 -> cycle 62 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@124100 OFF@124952
+17:12:08:983 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:12:08:986 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:12:08:990 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:12:10:976 -> cycle 63 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@126100 OFF@126952
+17:12:10:981 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:12:10:986 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:12:10:990 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:12:12:975 -> cycle 64 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@128100 OFF@128952
+17:12:12:980 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:12:12:984 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:12:12:990 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:12:14:974 -> cycle 65 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@130100 OFF@130952
+17:12:14:979 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:12:14:984 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:12:14:990 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:12:16:974 -> cycle 66 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@132100 OFF@132952
+17:12:16:991 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:12:16:991 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:12:16:991 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:12:18:984 -> cycle 67 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@134100 OFF@134952
+17:12:18:994 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:12:18:994 ->  logging cost: calls=0 avg=0 cyclesles
+17:12:18:994 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:12:20:977 -> cycle 68 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@136100 OFF@136952
+17:12:20:979 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:12:20:984 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:12:20:989 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:12:22:981 -> cycle 69 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@138100 OFF@138952
+17:12:22:982 ->  blocked in IPC (n/total/max ms): T1 /0 | T3 0/0/0
+17:12:22:984 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:12:22:991 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:12:24:972 -> cycle 70 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@140100 OFF@140952
+17:12:24:977 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:12:24:983 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:12:24:989 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:12:26:972 -> cycle 71 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@142100 OFF@142952
+17:12:26:978 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:12:26:985 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:12:26:988 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:12:28:971 -> cycle 72 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@144100 OFF@144952
+17:12:28:977 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:12:28:982 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:12:28:988 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:12:30:971 -> cycle 73 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@146100 OFF@146952
+17:12:30:977 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:12:30:983 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:12:30:988 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:12:32:971 -> cycle 74 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@148100 OFF@148952
+17:12:32:976 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:12:32:982 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:12:32:988 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:12:34:975 -> cycle 75 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@150100 OFF@150952
+17:12:34:983 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:12:34:985 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:12:34:987 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:12:36:974 -> cycle 76 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@152100 OFF@152952
+17:12:36:976 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:12:36:982 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:12:36:990 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:12:38:973 -> cycle 77 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@154100 OFF@154952
+17:12:38:977 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:12:38:985 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:12:38:988 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:12:40:972 -> cycle 78 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@156100 OFF@156952
+17:12:40:977 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:12:40:982 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:12:40:987 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:12:42:971 -> cycle 79 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@158100 OFF@158952
+17:12:42:977 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:12:42:982 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:12:42:986 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:12:44:973 -> cycle 80 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@160100 OFF@160952
+17:12:44:976 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:12:44:981 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:12:44:986 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:12:46:970 -> cycle 81 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@162100 OFF@162952
+17:12:46:976 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:12:46:981 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:12:46:986 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:12:48:973 -> cycle 82 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@164100 OFF@164952
+17:12:48:976 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:12:48:980 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:12:48:985 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:12:50:970 -> cycle 83 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@166100 OFF@166952
+17:12:50:976 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:12:50:980 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:12:50:985 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:12:52:971 -> cycle 84 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@168100 OFF@168952
+17:12:52:975 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:12:52:980 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:12:52:985 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:12:54:969 -> cycle 85 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@170100 OFF@170952
+17:12:54:974 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:12:54:979 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:12:54:985 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:12:56:970 -> cycle 86 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@172100 OFF@172952
+17:12:56:975 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:12:56:981 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:12:56:985 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:12:58:970 -> cycle 87 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@174100 OFF@174952
+17:12:58:978 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:12:58:979 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:12:58:984 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:13:00:969 -> cycle 88 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@176100 OFF@176952
+17:13:00:974 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:13:00:981 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:13:00:984 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:13:02:968 -> cycle 89 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@178100 OFF@178952
+17:13:02:974 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:13:02:979 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:13:02:984 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:13:04:974 -> cycle 90 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@180100 OFF@180952
+17:13:04:977 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:13:04:982 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:13:04:986 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:13:06:968 -> cycle 91 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@182100 OFF@182952
+17:13:06:972 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:13:06:978 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:13:06:983 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:13:08:976 -> cycle 92 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@184100 OFF@184952
+17:13:08:976 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:13:08:985 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:13:08:987 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:13:10:966 -> cycle 93 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@186100 OFF@186952
+17:13:10:972 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:13:10:977 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:13:10:983 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:13:12:966 -> cycle 94 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@188100 OFF@188952
+17:13:12:971 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:13:12:979 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:13:12:984 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:13:14:966 -> cycle 95 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@190100 OFF@190952
+17:13:14:971 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:13:14:977 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:13:14:982 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:13:16:972 -> cycle 96 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@192100 OFF@192952
+17:13:16:973 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:13:16:984 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:13:16:984 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:13:18:968 -> cycle 97 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@194100 OFF@194952
+17:13:18:973 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:13:18:985 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:13:18:985 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:13:20:967 -> cycle 98 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@196100 OFF@196952
+17:13:20:972 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:13:20:978 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:13:20:983 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:13:22:965 -> cycle 99 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@198100 OFF@198952
+17:13:22:970 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:13:22:976 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:13:22:981 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:13:24:965 -> cycle 100 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@200100 OFF@200952
+17:13:24:970 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:13:24:976 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:13:24:983 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:13:26:966 -> cycle 101 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@202100 OFF@202952
+17:13:26:971 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:13:26:975 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:13:26:981 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:13:28:967 -> cycle 102 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@204100 OFF@204952
+17:13:28:971 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:13:28:975 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:13:28:981 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:13:30:964 -> cycle 103 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@206100 OFF@206952
+17:13:30:969 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:13:30:975 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:13:30:980 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:13:32:966 -> cycle 104 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@208100 OFF@208952
+17:13:32:971 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:13:32:978 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:13:32:982 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:13:34:965 -> cycle 105 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@210100 OFF@210952
+17:13:34:971 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:13:34:975 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:13:34:979 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:13:36:965 -> cycle 106 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@212100 OFF@212952
+17:13:36:970 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:13:36:976 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:13:36:981 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:13:38:966 -> cycle 107 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@214100 OFF@214952
+17:13:38:972 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:13:38:974 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:13:38:979 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:13:40:964 -> cycle 108 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@216100 OFF@216952
+17:13:40:970 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:13:40:976 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:13:40:979 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:13:42:963 -> cycle 109 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@218100 OFF@218952
+17:13:42:969 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:13:42:976 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:13:42:980 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:13:44:964 -> cycle 110 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@220100 OFF@220952
+17:13:44:969 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:13:44:973 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:13:44:978 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:13:46:964 -> cycle 111 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@222100 OFF@222952
+17:13:46:968 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:13:46:974 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:13:46:980 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:13:48:963 -> cycle 112 [MESSAGE QUEUE]: T1 latency=0 ms | T2 response=902 ms | LED ON@224100 OFF@224952
+17:13:48:970 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:13:48:974 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+
+
+Case 2 (all distinct): 3 / 2 / 1
+IPC_QUEUE
+
+
+17:13:48:979 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2261/2560 cycles (avg 47.1 us)
+17:14:06:490 -> Q5 IPC=MESSAGE QUEUE | priorities T1=1 T2=1 T3=1 | preempt=1 | calChunks=109
+17:14:08:059 -> cycle 0 [MESSAGE QUEUE]: T1 latency=1 ms | T2 response=860 ms | LED ON@101 OFF@910
+17:14:08:065 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:14:08:071 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:14:08:076 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2260/2556 cycles (avg 47.0 us)
+17:14:10:062 -> cycle 1 [MESSAGE QUEUE]: T1 latency=1 ms | T2 response=822 ms | LED ON@2101 OFF@2872
+17:14:10:065 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:14:10:073 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:14:10:077 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2260/2556 cycles (avg 47.0 us)
+17:14:12:060 -> cycle 2 [MESSAGE QUEUE]: T1 latency=1 ms | T2 response=822 ms | LED ON@4101 OFF@4872
+17:14:12:066 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:14:12:071 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:14:12:075 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2260/2556 cycles (avg 47.0 us)
+17:14:14:060 -> cycle 3 [MESSAGE QUEUE]: T1 latency=1 ms | T2 response=822 ms | LED ON@6101 OFF@6872
+17:14:14:066 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:14:14:071 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:14:14:075 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2260/2556 cycles (avg 47.0 us)
+17:14:16:059 -> cycle 4 [MESSAGE QUEUE]: T1 latency=1 ms | T2 response=822 ms | LED ON@8101 OFF@8872
+17:14:16:064 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:14:16:070 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:14:16:075 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2260/2556 cycles (avg 47.0 us)
+17:14:18:060 -> cycle 5 [MESSAGE QUEUE]: T1 latency=1 ms | T2 response=822 ms | LED ON@10101 OFF@10872
+17:14:18:067 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:14:18:071 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:14:18:075 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2260/2556 cycles (avg 47.0 us)
+17:14:20:060 -> cycle 6 [MESSAGE QUEUE]: T1 latency=1 ms | T2 response=822 ms | LED ON@12101 OFF@12872
+17:14:20:067 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:14:20:072 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:14:20:075 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2260/2556 cycles (avg 47.0 us)
+17:14:22:060 -> cycle 7 [MESSAGE QUEUE]: T1 latency=1 ms | T2 response=822 ms | LED ON@14101 OFF@14872
+17:14:22:064 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:14:22:070 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:14:22:074 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2260/2556 cycles (avg 47.0 us)
+17:14:24:060 -> cycle 8 [MESSAGE QUEUE]: T1 latency=1 ms | T2 response=822 ms | LED ON@16101 OFF@16872
+17:14:24:067 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:14:24:069 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:14:24:077 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2260/2556 cycles (avg 47.0 us)
+17:14:26:058 -> cycle 9 [MESSAGE QUEUE]: T1 latency=1 ms | T2 response=822 ms | LED ON@18101 OFF@18872
+17:14:26:062 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:14:26:068 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:14:26:076 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2260/2556 cycles (avg 47.0 us)
+17:14:28:058 -> cycle 10 [MESSAGE QUEUE]: T1 latency=1 ms | T2 response=822 ms | LED ON@20101 OFF@20872
+17:14:28:064 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:14:28:069 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:14:28:074 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2260/2556 cycles (avg 47.0 us)
+17:14:30:059 -> cycle 11 [MESSAGE QUEUE]: T1 latency=1 ms | T2 response=822 ms | LED ON@22101 OFF@22872
+17:14:30:064 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:14:30:069 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:14:30:074 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2260/2556 cycles (avg 47.0 us)
+17:14:32:058 -> cycle 12 [MESSAGE QUEUE]: T1 latency=1 ms | T2 response=822 ms | LED ON@24101 OFF@24872
+17:14:32:062 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:14:32:069 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:14:32:072 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2260/2556 cycles (avg 47.0 us)
+17:14:34:057 -> cycle 13 [MESSAGE QUEUE]: T1 latency=1 ms | T2 response=822 ms | LED ON@26101 OFF@26872
+17:14:34:063 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:14:34:070 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:14:34:075 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2260/2556 cycles (avg 47.0 us)
+17:14:36:057 -> cycle 14 [MESSAGE QUEUE]: T1 latency=1 ms | T2 response=822 ms | LED ON@28101 OFF@28872
+17:14:36:062 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:14:36:072 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:14:36:073 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2260/2556 cycles (avg 47.0 us)
+17:14:38:057 -> cycle 15 [MESSAGE QUEUE]: T1 latency=1 ms | T2 response=822 ms | LED ON@30101 OFF@30872
+17:14:38:062 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:14:38:067 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:14:38:072 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2260/2556 cycles (avg 47.0 us)
+17:14:40:057 -> cycle 16 [MESSAGE QUEUE]: T1 latency=1 ms | T2 response=822 ms | LED ON@32101 OFF@32872
+17:14:40:062 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:14:40:070 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:14:40:073 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2260/2556 cycles (avg 47.0 us)
+17:14:42:057 -> cycle 17 [MESSAGE QUEUE]: T1 latency=1 ms | T2 response=822 ms | LED ON@34101 OFF@34872
+17:14:42:062 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:14:42:068 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:14:42:071 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2260/2556 cycles (avg 47.0 us)
+17:14:44:057 -> cycle 18 [MESSAGE QUEUE]: T1 latency=1 ms | T2 response=822 ms | LED ON@36101 OFF@36872
+17:14:44:062 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:14:44:069 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:14:44:071 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2260/2556 cycles (avg 47.0 us)
+17:14:46:056 -> cycle 19 [MESSAGE QUEUE]: T1 latency=1 ms | T2 response=822 ms | LED ON@38101 OFF@38872
+17:14:46:061 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:14:46:066 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:14:46:071 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2260/2556 cycles (avg 47.0 us)
+17:14:48:056 -> cycle 20 [MESSAGE QUEUE]: T1 latency=1 ms | T2 response=822 ms | LED ON@40101 OFF@40872
+17:14:48:061 ->  blocked in IPC (n/total/max ms): T1 0/0/0 | T2 0/0/0 | T3 0/0/0
+17:14:48:067 ->  logging cost: calls=0 avg=0 cycles max=0 cycles
+17:14:48:071 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=2246/2260/2556 cycles (avg 47.0 us)
+
+
+
+Case 2 (all distinct): 3 / 2 / 1
+IPC_MUTEX 
+
+
+17:17:42:667 -> Q5 IPC=MUTEX | priorities T1=3 T2=2 T3=1 | preempt=1 | calChunks=109
+17:17:44:238 -> cycle 0 [MUTEX]: T1 latency=284 ms | T2 response=1186 ms | LED ON@384 OFF@1236
+17:17:44:248 ->  blocked in IPC (n/total/max ms): T1 1/284/284 | T2 0/0/0 | T3 0/0/0
+17:17:44:249 ->  log: Task1 blocked 284 ms (resumed at tick 384)
+17:17:44:255 ->  logging cost: calls=1 avg=136 cycles max=136 cycles
+17:17:44:263 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=447/447/447 cycles (avg 9.3 us)
+17:17:46:240 -> cycle 1 [MUTEX]: T1 latency=251 ms | T2 response=1153 ms | LED ON@2351 OFF@3203
+17:17:46:244 ->  blocked in IPC (n/total/max ms): T1 2/535/284 | T2 0/0/0 | T3 0/0/0
+17:17:46:249 ->  log: Task1 blocked 251 ms (resumed at tick 2351)
+17:17:46:255 ->  logging cost: calls=2 avg=135 cycles max=136 cycles
+17:17:46:260 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=447/447/447 cycles (avg 9.3 us)
+17:17:48:240 -> cycle 2 [MUTEX]: T1 latency=251 ms | T2 response=1153 ms | LED ON@4351 OFF@5203
+17:17:48:252 ->  blocked in IPC (n/total/max ms): T1 3/786/284 | T2 0/0/0 | T3 0/0/0
+17:17:48:253 ->  log: Task1 blocked 251 ms (resumed at tick 4351)
+17:17:48:256 ->  logging cost: calls=3 avg=135 cycles max=136 cycles
+17:17:48:260 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=447/447/447 cycles (avg 9.3 us)
+17:17:50:239 -> cycle 3 [MUTEX]: T1 latency=251 ms | T2 response=1153 ms | LED ON@6351 OFF@7203
+17:17:50:245 ->  blocked in IPC (n/total/max ms): T1 4/1037/284 | T2 0/0/0 | T3 0/0/0
+17:17:50:250 ->  log: Task1 blocked 251 ms (resumed at tick 6351)
+17:17:50:256 ->  logging cost: calls=4 avg=135 cycles max=136 cycles
+17:17:50:259 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=447/447/447 cycles (avg 9.3 us)
+17:17:52:239 -> cycle 4 [MUTEX]: T1 latency=251 ms | T2 response=1153 ms | LED ON@8351 OFF@9203
+17:17:52:245 ->  blocked in IPC (n/total/max ms): T1 5/1288/284 | T2 0/0/0 | T3 0/0/0
+17:17:52:254 ->  log: Task1 blocked 251 ms (resumed at tick 8351)
+17:17:52:256 ->  logging cost: calls=5 avg=135 cycles max=136 cycles
+17:17:52:259 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=447/447/447 cycles (avg 9.3 us)
+17:17:54:239 -> cycle 5 [MUTEX]: T1 latency=251 ms | T2 response=1153 ms | LED ON@10351 OFF@11203
+17:17:54:247 ->  blocked in IPC (n/total/max ms): T1 6/1539/284 | T2 0/0/0 | T3 0/0/0
+17:17:54:252 ->  log: Task1 blocked 251 ms (resumed at tick 10351)
+17:17:54:254 ->  logging cost: calls=6 avg=135 cycles max=136 cycles
+17:17:54:259 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=447/447/447 cycles (avg 9.3 us)
+17:17:56:239 -> cycle 6 [MUTEX]: T1 latency=251 ms | T2 response=1153 ms | LED ON@12351 OFF@13203
+17:17:56:244 ->  blocked in IPC (n/total/max ms): T1 7/1790/284 | T2 0/0/0 | T3 0/0/0
+17:17:56:249 ->  log: Task1 blocked 251 ms (resumed at tick 12351)
+17:17:56:255 ->  logging cost: calls=7 avg=135 cycles max=136 cycles
+17:17:56:259 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=447/447/447 cycles (avg 9.3 us)
+17:17:58:236 -> cycle 7 [MUTEX]: T1 latency=251 ms | T2 response=1153 ms | LED ON@14351 OFF@15203
+17:17:58:242 ->  blocked in IPC (n/total/max ms): T1 8/2041/284 | T2 0/0/0 | T3 0/0/0
+17:17:58:248 ->  log: Task1 blocked 251 ms (resumed at tick 14351)
+17:17:58:253 ->  logging cost: calls=8 avg=135 cycles max=136 cycles
+17:17:58:258 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=447/447/447 cycles (avg 9.3 us)
+17:18:00:238 -> cycle 8 [MUTEX]: T1 latency=251 ms | T2 response=1153 ms | LED ON@16351 OFF@17203
+17:18:00:246 ->  blocked in IPC (n/total/max ms): T1 9/2292/284 | T2 0/0/0 | T3 0/0/0
+17:18:00:248 ->  log: Task1 blocked 251 ms (resumed at tick 16351)
+17:18:00:254 ->  logging cost: calls=9 avg=135 cycles max=136 cycles
+17:18:00:258 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=447/447/447 cycles (avg 9.3 us)
+17:18:02:238 -> cycle 9 [MUTEX]: T1 latency=251 ms | T2 response=1153 ms | LED ON@18351 OFF@19203
+17:18:02:243 ->  blocked in IPC (n/total/max ms): T1 10/2543/284 | T2 0/0/0 | T3 0/0/0
+17:18:02:249 ->  log: Task1 blocked 251 ms (resumed at tick 18351)
+17:18:02:253 ->  logging cost: calls=10 avg=135 cycles max=136 cycles
+17:18:02:258 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=447/447/447 cycles (avg 9.3 us)
+17:18:04:236 -> cycle 10 [MUTEX]: T1 latency=251 ms | T2 response=1153 ms | LED ON@20351 OFF@21203
+17:18:04:242 ->  blocked in IPC (n/total/max ms): T1 11/2794/284 | T2 0/0/0 | T3 0/0/0
+17:18:04:252 ->  log: Task1 blocked 251 ms (resumed at tick 20351)
+17:18:04:254 ->  logging cost: calls=11 avg=135 cycles max=136 cycles
+17:18:04:263 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=447/447/447 cycles (avg 9.3 us)
+17:18:06:238 -> cycle 11 [MUTEX]: T1 latency=251 ms | T2 response=1153 ms | LED ON@22351 OFF@23203
+17:18:06:249 ->  blocked in IPC (n/total/max ms): T1 12/3045/284 | T2 0/0/0 | T3 0/0/0
+17:18:06:249 ->  log: Task1 blocked 251 ms (resumed at tick 22351)
+17:18:06:255 ->  logging cost: calls=12 avg=135 cycles max=136 cycles
+17:18:06:258 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=447/447/447 cycles (avg 9.3 us)
+17:18:08:237 -> cycle 12 [MUTEX]: T1 latency=251 ms | T2 response=1153 ms | LED ON@24351 OFF@25203
+17:18:08:242 ->  blocked in IPC (n/total/max ms): T1 13/3296/284 | T2 0/0/0 | T3 0/0/0
+17:18:08:248 ->  log: Task1 blocked 251 ms (resumed at tick 24351)
+17:18:08:254 ->  logging cost: calls=13 avg=135 cycles max=136 cycles
+17:18:08:258 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=447/447/447 cycles (avg 9.3 us)
+17:18:10:236 -> cycle 13 [MUTEX]: T1 latency=251 ms | T2 response=1153 ms | LED ON@26351 OFF@27203
+17:18:10:241 ->  blocked in IPC (n/total/max ms): T1 14/3547/284 | T2 0/0/0 | T3 0/0/0
+17:18:10:249 ->  log: Task1 blocked 251 ms (resumed at tick 26351)
+17:18:10:252 ->  logging cost: calls=14 avg=135 cycles max=136 cycles
+17:18:10:257 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=447/447/447 cycles (avg 9.3 us)
+17:18:12:236 -> cycle 14 [MUTEX]: T1 latency=251 ms | T2 response=1153 ms | LED ON@28351 OFF@29203
+17:18:12:241 ->  blocked in IPC (n/total/max ms): T1 15/3798/284 | T2 0/0/0 | T3 0/0/0
+17:18:12:247 ->  log: Task1 blocked 251 ms (resumed at tick 28351)
+17:18:12:252 ->  logging cost: calls=15 avg=135 cycles max=136 cycles
+17:18:12:257 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=447/447/447 cycles (avg 9.3 us)
+17:18:14:236 -> cycle 15 [MUTEX]: T1 latency=251 ms | T2 response=1153 ms | LED ON@30351 OFF@31203
+17:18:14:241 ->  blocked in IPC (n/total/max ms): T1 16/4049/284 | T2 0/0/0 | T3 0/0/0
+17:18:14:247 ->  log: Task1 blocked 251 ms (resumed at tick 30351)
+17:18:14:258 ->  logging cost: calls=16 avg=135 cycles max=136 cycles
+17:18:14:258 ->  IPC cost per LED access ntended, n=100): min/avg/max=447/447/447 cycles (avg 9.3 us)
+17:18:16:237 -> cycle 16 [MUTEX]: T1 latency=251 ms | T2 response=1153 ms | LED ON@32351 OFF@33203
+17:18:16:241 ->  blocked in IPC (n/total/max ms): T1 17/4300/284 | T2 0/0/0 | T3 0/0/0
+17:18:16:247 ->  log: Task1 blocked 251 ms (resumed at tick 32351)
+17:18:16:252 ->  logging cost: calls=17 avg=135 cycles max=136 cycles
+17:18:16:256 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=447/447/447 cycles (avg 9.3 us)
+17:18:18:238 -> cycle 17 [MUTEX]: T1 latency=251 ms | T2 response=1153 ms | LED ON@34351 OFF@35203
+17:18:18:241 ->  blocked in IPC (n/total/max ms): T1 18/4551/284 | T2 0/0/0 | T3 0/0/0
+17:18:18:246 ->  log: Task1 blocked 251 ms (resumed at tick 34351)
+17:18:18:250 ->  logging cost: calls=18 avg=135 cycles max=136 cycles
+17:18:18:256 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=447/447/447 cycles (avg 9.3 us)
+17:18:20:235 -> cycle 18 [MUTEX]: T1 latency=251 ms | T2 response=1153 ms | LED ON@36351 OFF@37203
+17:18:20:243 ->  blocked in IPC (n/total/max ms): T1 19/4802/284 | T2 0/0/0 | T3 0/0/0
+17:18:20:247 ->  log: Task1 blocked 251 ms (resumed at tick 36351)
+17:18:20:251 ->  logging cost: calls=19 avg=135 cycles max=136 cycles
+17:18:20:256 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=447/447/447 cycles (avg 9.3 us)
+17:18:22:234 -> cycle 19 [MUTEX]: T1 latency=251 ms | T2 response=1153 ms | LED ON@38351 OFF@39203
+17:18:22:241 ->  blocked in IPC (n/total/max ms): T1 20/5053/284 | T2 0/0/0 | T3 0/0/0
+17:18:22:247 ->  log: Task1 blocked 251 ms (resumed at tick 38351)
+17:18:22:252 ->  logging cost: calls=20 avg=135 cycles max=136 cycles
+17:18:22:256 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=447/447/447 cycles (avg 9.3 us)
+17:18:24:246 -> cycle 20 [MUTEX]: T1 latency=251 ms | T2 response=1153 ms | LED ON@40351 OFF@41203
+17:18:24:246 ->  blocked in IPC (n/total/max ms): T1 21/5304/284 | T2 0/0/0 | T3 0/0/0
+17:18:24:246 ->  log: Task1 blocked 251 ms (resumed at tick 40351)
+17:18:24:259 ->  logging cost: calls=21 avg=135 cycles max=136 cycles
+17:18:24:259 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=447/447/447 cycles (avg 9.3 us)
+17:18:26:233 -> cycle 21 [MUTEX]: T1 latency=251 ms | T2 response=1153 ms | LED ON@42351 OFF@43203
+17:18:26:239 ->  blocked in IPC (n/total/max ms): T1 22/5555/284 | T2 0/0/0 | T3 0/0/0
+17:18:26:244 ->  log: Task1 blocked 251 ms (resumed at tick 42351)
+17:18:26:249 ->  logging cost: calls=22 avg=135 cycles max=136 cycles
+17:18:26:256 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=447/447/447 cycles (avg 9.3 us)
+17:18:28:233 -> cycle 22 [MUTEX]: T1 latency=251 ms | T2 response=1153 ms | LED ON@44351 OFF@45203
+17:18:28:238 ->  blocked in IPC (n/total/max ms): T1 23/5806/284 | T2 0/0/0 | T3 0/0/0
+17:18:28:244 ->  log: Task1 blocked 251 ms (resumed at tick 44351)
+17:18:28:249 ->  logging cost: calls=23 avg=135 cycles max=136 cycles
+17:18:28:256 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=447/447/447 cycles (avg 9.3 us)
+17:18:30:272 -> cycle 23 [MUTEX]: T1 latency=251 ms | T2 response=1153 ms | LED ON@46351 OFF@47203
+17:18:30:272 ->  blocked in IPC (n/total/max ms): T1 24/6057/284 | T2 0/0/0 | T3 0/0/0
+17:18:30:272 ->  log: Task1 blocked 251 ms (resumed at tick 46351)
+17:18:30:286 ->  logging cost: calls=24 avg=135 cycles max=136 cycles
+17:18:30:286 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=447/447/447 cycles (avg 9.3 us)
+17:18:32:307 -> cycle 24 [MUTEX]: T1 latency=251 ms | T2 response=1153 ms | LED ON@48351 OFF@49203
+17:18:32:307 ->  blocked in IPC (n/total/max ms): T1 25/6308/284 | T2 0/0/0 | T3 0/0/0
+17:18:32:307 ->  log: Task1 blocked 251 ms (resumed at tick 48351)
+17:18:32:307 ->  logging cost: calls=25 avg=135 cycles max=136 cycles
+17:18:32:307 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=447/447/447 cycles (avg 9.3 us)
+17:18:35:138 -> cycle 25 [MUTEX]: T1 latency=251 ms | T2 response=1153 ms | LED ON@50351 OFF@51203
+17:18:35:138 ->  blocked in IPC (n/total/max ms): T1 26/6559/284 | T2 0/0/0 | T3 0/0/0
+17:18:35:138 ->  log: Task1 blocked 251 ms (resumed at tick 50351)
+17:18:35:138 ->  logging cost: calls=26 avg=135 cycles max=136 cycles
+17:18:35:138 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=447/447/447 cycles (avg 9.3 us)
+17:18:36:276 -> cycle 26 [MUTEX]: T1 latency=251 ms | T2 response=1153 ms | LED ON@52351 OFF@53203
+17:18:36:276 ->  blocked in IPC (n/total/max ms): T1 27/6810/284 | T2 0/0/0 | T3 0/0/0
+17:18:36:276 ->  log: Task1 blocked 251 ms (resumed at tick 52351)
+17:18:36:276 ->  logging cost: calls=27 avg=135 cycles max=136 cycles
+17:18:36:276 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=447/447/447 cycles (avg 9.3 us)
+17:18:38:248 -> cycle 27 [MUTEX]: T1 latency=251 ms | T2 response=1153 ms | LED ON@54351 OFF@55203
+17:18:38:248 ->  blocked in IPC (n/total/max ms): T1 28/7061/284 | T2 0/0/0 | T3 0/0/0
+17:18:38:248 ->  log: Task1 blocked 251 ms (resumed at tick 54351)
+17:18:38:251 ->  logging cost: calls=28 avg=135 cycles max=136 cycles
+17:18:38:253 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=447/447/447 cycles (avg 9.3 us)
+17:18:40:231 -> cycle 28 [MUTEX]: T1 latency=251 ms | T2 response=1153 ms | LED ON@56351 OFF@57203
+17:18:40:236 ->  blocked in IPC (n/total/max ms): T1 29/7312/284 | T2 0/0/0 | T3 0/0/0
+17:18:40:242 ->  log: Task1 blocked 251 ms (resumed at tick 56351)
+17:18:40:335 ->  logging cost: calls=29 avg=135 cycles max=136 cycles
+17:18:40:335 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=447/447/447 cycles (avg 9.3 us)
+17:18:42:232 -> cycle 29 [MUTEX]: T1 latency=251 ms | T2 response=1153 ms | LED ON@58351 OFF@59203
+17:18:42:238 ->  blocked in IPC (n/total/max ms): T1 30/7563/284 | T2 0/0/0 | T3 0/0/0
+17:18:42:244 ->  log: Task1 blocked 251 ms (resumed at tick 58351)
+17:18:42:247 ->  logging cost: calls=30 avg=135 cycles max=136 cycles
+17:18:42:253 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=447/447/447 cycles (avg 9.3 us)
+17:18:44:233 -> cycle 30 [MUTEX]: T1 latency=251 ms | T2 response=1153 ms | LED ON@60351 OFF@61203
+17:18:44:237 ->  blocked in IPC (n/total/max ms): T1 31/7814/284 | T2 0/0/0 | T3 0/0/0
+17:18:44:244 ->  log: Task1 blocked 251 ms (resumed at tick 60351)
+17:18:44:249 ->  logging cost: calls=31 avg=135 cycles max=136 cycles
+17:18:44:253 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=447/447/447 cycles (avg 9.3 us)
+17:18:46:231 -> cycle 31 [MUTEX]: T1 latency=251 ms | T2 response=1153 ms | LED ON@62351 OFF@63203
+17:18:46:236 ->  blocked in IPC (n/total/max ms): T1 32/8065/284 | T2 0/0/0 | T3 0/0/0
+17:18:46:243 ->  log: Task1 blocked 251 ms (resumed at tick 62351)
+17:18:46:249 ->  logging cost: calls=32 avg=135 cycles max=136 cycles
+17:18:46:252 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=447/447/447 cycles (avg 9.3 us)
+17:18:48:232 -> cycle 32 [MUTEX]: T1 latency=251 ms | T2 response=1153 ms | LED ON@64351 OFF@65203
+17:18:48:236 ->  blocked in IPC (n/total/max ms): T1 33/8316/284 | T2 0/0/0 | T3 0/0/0
+17:18:48:241 ->  log: Task1 blocked 251 ms (resumed at tick 64351)
+17:18:48:247 ->  logging cost: calls=33 avg=135 cycles max=136 cycles
+17:18:48:253 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=447/447/447 cycles (avg 9.3 us)
+17:18:50:300 -> cycle 33 [MUTEX]: T1 latency=251 ms | T2 response=1153 ms | LED ON@66351 OFF@67203
+17:18:50:300 ->  blocked in IPC (n/total/max ms): T1 34/8567/284 | T2 0/0/0 | T3 0/0/0
+17:18:50:300 ->  log: Task1 blocked 251 ms (resumed at tick 66351)
+17:18:50:300 ->  logging cost: calls=34 avg=135 cycles max=136 cycles
+17:18:50:300 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=447/447/447 cycles (avg 9.3 us)
+17:18:53:585 -> cycle 34 [MUTEX]: T1 latency=251 ms | T2 response=1153 ms | LED ON@68351 OFF@69203
+17:18:53:585 ->  blocked in IPC (n/total/max ms): T1 35/8818/284 | T2 0/0/0 | T3 0/0/0
+17:18:53:585 ->  log: Task1 blocked 251 ms (resumed at tick 68351)
+17:18:53:585 ->  logging cost: calls=35 avg=135 cycles max=136 cycles
+17:18:53:585 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=447/447/447 cycles (avg 9.3 us)
+
+
+
+Case 1 (all same):     1 / 1 / 1
+IPC_MUTEX  
+
+
+
+17:19:05:695 -> Q5 IPC=MUTEX | priorities T1=1 T2=1 T3=1 | preempt=1 | calChunks=109
+17:19:07:484 -> cycle 0 [MUTEX]: T1 latency=522 ms | T2 response=1072 ms | LED ON@622 OFF@1122
+17:19:07:484 ->  blocked in IPC (n/total/max ms): T1 1/521/521 | T2 1/265/265 | T3 0/0/0
+17:19:07:484 ->  log: Task1 blocked 521 ms (resumed at tick 622)
+17:19:07:484 ->  log: Task2 blocked 265 ms (resumed at tick 1122)
+17:19:07:484 ->  logging cost: calls=2 avg=136 cycles max=136 cycles
+17:19:07:484 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=447/447/447 cycles (avg 9.3 us)
+17:19:09:270 -> cycle 1 [MUTEX]: T1 latency=456 ms | T2 response=1006 ms | LED ON@2556 OFF@3056
+17:19:09:272 ->  blocked in IPC (n/total/max ms): T1 2/976/521 | T2 2/464/265 | T3 0/0/0
+17:19:09:278 ->  log: Task1 blocked 455 ms (resumed at tick 2556)
+17:19:09:285 ->  log: Task2 blocked 199 ms (resumed at tick 3056)
+17:19:09:289 ->  logging cost: calls=4 avg=135 cycles max=136 cycles
+17:19:09:291 ->  IPC cost pe100): min/avg/max=447/447/447 cycles (avg 9.3 us)
+17:19:11:268 -> cycle 2 [MUTEX]: T1 latency=456 ms | T2 response=1006 ms | LED ON@4556 OFF@5056
+17:19:11:275 ->  blocked in IPC (n/total/max ms): T1 3/1431/521 | T2 3/663/265 | T3 0/0/0
+17:19:11:280 ->  log: Task1 blocked 455 ms (resumed at tick 4556)
+17:19:11:284 ->  log: Task2 blocked 199 ms (resumed at tick 5056)
+17:19:11:288 ->  logging cost: calls=6 avg=135 cycles max=136 cycles
+17:19:11:291 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=447/447/447 cycles (avg 9.3 us)
+17:19:13:268 -> cycle 3 [MUTEX]: T1 latency=456 ms | T2 response=1006 ms | LED ON@6556 OFF@7056
+17:19:13:272 ->  blocked in IPC (n/total/max ms): T1 4/1886/521 | T2 4/862/265 | T3 0/0/0
+17:19:13:277 ->  log: Task1 blocked 455 ms (resumed at tick 6556)
+17:19:13:282 ->  log: Task2 blocked 199 ms (resumed at tick 7056)
+17:19:13:290 ->  logging cost: calls=8 avg=135 cycles max=136 cycles
+17:19:13:293 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=447/447/447 cycles (avg 9.3 us)
+17:19:15:268 -> cycle 4 [MUTEX]: T1 latency=456 ms | T2 response=1006 ms | LED ON@8556 OFF@9056
+17:19:15:275 ->  blocked in IPC (n/total/max ms): T1 5/2341/521 | T2 5/1061/265 | T3 0/0/0
+17:19:15:279 ->  log: Task1 blocked 455 ms (resumed at tick 8556)
+17:19:15:285 ->  log: Task2 blocked 199 ms (resumed at tick 9056)
+17:19:15:289 ->  logging cost: calls=10 avg=135 cycles max=136 cycles
+17:19:15:291 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=447/447/447 cycles (avg 9.3 us)
+17:19:17:268 -> cycle 5 [MUTEX]: T1 latency=456 ms | T2 response=1006 ms | LED ON@10556 OFF@11056
+17:19:17:274 ->  blocked in IPC (n/total/max ms): T1 6/2796/521 | T2 6/1260/265 | T3 0/0/0
+17:19:17:280 ->  log: Task1 blocked 455 ms (resumed at tick 10556)
+17:19:17:284 ->  log: Task2 blocked 199 ms (resumed at tick 11056)
+17:19:17:289 ->  logging cost: calls=12 avg=135 cycles max=136 cycles
+17:19:17:291 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=447/447/447 cycles (avg 9.3 us)
+17:19:19:265 -> cycle 6 [MUTEX]: T1 latency=456 ms | T2 response=1006 ms | LED ON@12556 OFF@13056
+17:19:19:271 ->  blocked in IPC (n/total/max ms): T1 7/3251/521 | T2 7/1459/265 | T3 0/0/0
+17:19:19:276 ->  log: Task1 blocked 455 ms (resumed at tick 12556)
+17:19:19:282 ->  log: Task2 blocked 199 ms (resumed at tick 13056)
+17:19:19:288 ->  logging cost: calls=14 avg=135 cycles max=136 cycles
+17:19:19:290 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=447/447/447 cycles (avg 9.3 us)
+17:19:21:267 -> cycle 7 [MUTEX]: T1 latency=456 ms | T2 response=1006 ms | LED ON@14556 OFF@15056
+17:19:21:275 ->  blocked in IPC (n/total/max ms): T1 8/3706/521 | T2 8/1658/265 | T3 0/0/0
+17:19:21:280 ->  log: Task1 blocked 455 ms (resumed at tick 14556)
+17:19:21:285 ->  log: Task2 blocked 199 ms (resumed at tick 15056)
+17:19:21:287 ->  logging cost: calls=16 avg=135 cycles max=136 cycles
+17:19:21:290 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=447/447/447 cycles (avg 9.3 us)
+17:19:23:268 -> cycle 8 [MUTEX]: T1 latency=456 ms | T2 response=1006 ms | LED ON@16556 OFF@17056
+17:19:23:272 ->  blocked in IPC (n/total/max ms): T1 9/4161/521 | T2 9/1857/265 | T3 0/0/0
+17:19:23:277 ->  log: Task1 blocked 455 ms (resumed at tick 16556)
+17:19:23:282 ->  log: Task2 blocked 199 ms (resumed at tick 17056)
+17:19:23:287 ->  logging cost: calls=18 avg=135 cycles max=136 cycles
+17:19:23:290 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=447/447/447 cycles (avg 9.3 us)
+17:19:25:265 -> cycle 9 [MUTEX]: T1 latency=456 ms | T2 response=1006 ms | LED ON@18556 OFF@19056
+17:19:25:271 ->  blocked in IPC (n/total/max ms): T1 10/4616/521 | T2 10/2056/265 | T3 0/0/0
+17:19:25:279 ->  log: Task1 blocked 455 ms (resumed at tick 18556)
+17:19:25:281 ->  log: Task2 blocked 199 ms (resumed at tick 19056)
+17:19:25:287 ->  logging cost: calls=20 avg=135 cycles max=136 cycles
+17:19:25:292 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=447/447/447 cycles (avg 9.3 us)
+17:19:27:266 -> cycle 10 [MUTEX]: T1 latency=456 ms | T2 response=1006 ms | LED ON@20556 OFF@21056
+17:19:27:274 ->  blocked in IPC (n/total/max ms): T1 11/5071/521 | T2 11/2255/265 | T3 0/0/0
+17:19:27:279 ->  log: Task1 blocked 455 ms (resumed at tick 20556)
+17:19:27:282 ->  log: Task2 blocked 199 ms (resumed at tick 21056)
+17:19:27:286 ->  logging cost: calls=22 avg=135 cycles max=136 cycles
+17:19:27:292 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=447/447/447 cycles (avg 9.3 us)
+17:19:29:266 -> cycle 11 [MUTEX]: T1 latency=456 ms | T2 response=1006 ms | LED ON@22556 OFF@23056
+17:19:29:271 ->  blocked in IPC (n/total/max ms): T1 12/5526/521 | T2 12/2454/265 | T3 0/0/0
+17:19:29:279 ->  log: Task1 blocked 455 ms (resumed at tick 22556)
+17:19:29:282 ->  log: Task2 blocked 199 ms (resumed at tick 23056)
+17:19:29:286 ->  logging cost: calls=24 avg=135 cycles max=136 cycles
+17:19:29:292 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=447/447/447 cycles (avg 9.3 us)
+17:19:31:265 -> cycle 12 [MUTEX]: T1 latency=456 ms | T2 response=1006 ms | LED ON@24556 OFF@25056
+17:19:31:271 ->  blocked in IPC (n/total/max ms): T1 13/5981/521 | T2 13/2653/265 | T3 0/0/0
+17:19:31:277 ->  log: Task1 blocked 455 ms (resumed at tick 24556)
+17:19:31:280 ->  log: Task2 blocked 199 ms (resumed at tick 25056)
+17:19:31:289 ->  logging cost: calls=26 avg=135 cycles max=136 cycles
+17:19:31:292 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=447/447/447 cycles (avg 9.3 us)
+17:19:33:265 -> cycle 13 [MUTEX]: T1 latency=456 ms | T2 response=1006 ms | LED ON@26556 OFF@27056
+17:19:33:271 ->  blocked in IPC (n/total/max ms): T1 14/6436/521 | T2 14/2852/265 | T3 0/0/0
+17:19:33:281 ->  log: Task1 blocked 455 ms (resumed at tick 26556)
+17:19:33:282 ->  log: Task2 blocked 199 ms (resumed at tick 27056)
+17:19:33:286 ->  logging cost: calls=28 avg=135 cycles max=136 cycles
+17:19:33:291 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=447/447/447 cycles (avg 9.3 us)
+17:19:35:265 -> cycle 14 [MUTEX]: T1 latency=456 ms | T2 response=1006 ms | LED ON@28556 OFF@29056
+17:19:35:270 ->  blocked in IPC (n/total/max ms): T1 15/6891/521 | T2 15/3051/265 | T3 0/0/0
+17:19:35:277 ->  log: Task1 blocked 455 ms (resumed at tick 28556)
+17:19:35:280 ->  log: Task2 blocked 199 ms (resumed at tick 29056)
+17:19:35:286 ->  logging cost: calls=30 avg=135 cycles max=136 cycles
+17:19:35:291 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=447/447/447 cycles (avg 9.3 us)
+17:19:37:265 -> cycle 15 [MUTEX]: T1 latency=456 ms | T2 response=1006 ms | LED ON@30556 OFF@31056
+17:19:37:270 ->  blocked in IPC (n/total/max ms): T1 16/7346/521 | T2 16/3250/265 | T3 0/0/0
+17:19:37:278 ->  log: Task1 blocked 455 ms (resumed at tick 30556)
+17:19:37:280 ->  log: Task2 blocked 199 ms (resumed at tick 31056)
+17:19:37:285 ->  logging cost: calls=32 avg=135 cycles max=136 cycles
+17:19:37:292 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=447/447/447 cycles (avg 9.3 us)
+17:19:39:266 -> cycle 16 [MUTEX]: T1 latency=456 ms | T2 response=1006 ms | LED ON@32556 OFF@33056
+17:19:39:272 ->  blocked in IPC (n/total/max ms): T1 17/7801/521 | T2 17/3449/265 | T3 0/0/0
+17:19:39:280 ->  log: Task1 blocked 455 ms (resumed at tick 32556)
+17:19:39:281 ->  log: Task2 blocked 199 ms (resumed at tick 33056)
+17:19:39:288 ->  logging cost: calls=34 avg=135 cycles max=136 cycles
+17:19:39:290 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=447/447/447 cycles (avg 9.3 us)
+17:19:41:263 -> cycle 17 [MUTEX]: T1 latency=456 ms | T2 response=1006 ms | LED ON@34556 OFF@35056
+17:19:41:268 ->  blocked in IPC (n/total/max ms): T1 18/8256/521 | T2 18/3648/265 | T3 0/0/0
+17:19:41:281 ->  log: Task1 blocked 455 ms (resumed at tick 34556)
+17:19:41:282 ->  log: Task2 blocked 199 ms (resumed at tick 35056)
+17:19:41:285 ->  logging cost: calls=36 avg=135 cycles max=136 cycles
+17:19:41:291 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=447/447/447 cycles (avg 9.3 us)
+17:19:43:265 -> cycle 18 [MUTEX]: T1 latency=456 ms | T2 response=1006 ms | LED ON@36556 OFF@37056
+17:19:43:269 ->  blocked in IPC (n/total/max ms): T1 19/8711/521 | T2 19/3847/265 | T3 0/0/0
+17:19:43:277 ->  log: Task1 blocked 455 ms (resumed at tick 36556)
+17:19:43:279 ->  log: Task2 blocked 199 ms (resumed at tick 37056)
+17:19:43:285 ->  logging cost: calls=38 avg=135 cycles max=136 cycles
+17:19:43:292 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=447/447/447 cycles (avg 9.3 us)
+17:19:45:265 -> cycle 19 [MUTEX]: T1 latency=456 ms | T2 response=1006 ms | LED ON@38556 OFF@39056
+17:19:45:269 ->  blocked in IPC (n/total/max ms): T1 20/9166/521 | T2 20/4046/265 | T3 0/0/0
+17:19:45:279 ->  log: Task1 blocked 455 ms (resumed at tick 38556)
+17:19:45:279 ->  log: Task2 blocked 199 ms (resumed at tick 39056)
+17:19:45:284 ->  logging cost: calls=40 avg=135 cycles max=136 cycles
+17:19:45:289 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=447/447/447 cycles (avg 9.3 us)
+17:19:47:265 -> cycle 20 [MUTEX]: T1 latency=456 ms | T2 response=1006 ms | LED ON@40556 OFF@41056
+17:19:47:268 ->  blocked in IPC (n/total/max ms): T1 21/9621/521 | T2 21/4245/265 | T3 0/0/0
+17:19:47:275 ->  log: Task1 blocked 455 ms (resumed at tick 40556)
+17:19:47:278 ->  log: Task2 blocked 199 ms (resumed at tick 41056)
+17:19:47:284 ->  logging cost: calls=42 avg=135 cycles max=136 cycles
+17:19:47:289 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=447/447/447 cycles (avg 9.3 us)
+17:19:49:263 -> cycle 21 [MUTEX]: T1 latency=456 ms | T2 response=1006 ms | LED ON@42556 OFF@43056
+17:19:49:268 ->  blocked in IPC (n/total/max ms): T1 22/10076/521 | T2 22/4444/265 | T3 0/0/0
+17:19:49:278 ->  log: Task1 blocked 455 ms (resumed at tick 42556)
+17:19:49:280 ->  log: Task2 blocked 199 ms (resumed at tick 43056)
+17:19:49:284 ->  logging cost: calls=44 avg=135 cycles max=136 cycles
+17:19:49:289 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=447/447/447 cycles (avg 9.3 us)
+17:19:51:265 -> cycle 22 [MUTEX]: T1 latency=456 ms | T2 response=1006 ms | LED ON@44556 OFF@45056
+17:19:51:267 ->  blocked in IPC (n/total/max ms): T1 23/10531/521 | T2 23/4643/265 | T3 0/0/0
+17:19:51:276 ->  log: Task1 blocked 455 ms (resumed at tick 44556)
+17:19:51:278 ->  log: Task2 blocked 199 ms (resumed at tick 45056)
+17:19:51:283 ->  logging cost: calls=46 avg=135 cycles max=136 cycles
+17:19:51:289 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=447/447/447 cycles (avg 9.3 us)
+17:19:53:263 -> cycle 23 [MUTEX]: T1 latency=456 ms | T2 response=1006 ms | LED ON@46556 OFF@47056
+17:19:53:268 ->  blocked in IPC (n/total/max ms): T1 24/10986/521 | T2 24/4842/265 | T3 0/0/0
+17:19:53:276 ->  log: Task1 blocked 455 ms (resumed at tick 46556)
+17:19:53:278 ->  log: Task2 blocked 199 ms (resumed at tick 47056)
+17:19:53:283 ->  logging cost: calls=48 avg=135 cycles max=136 cycles
+17:19:53:288 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=447/447/447 cycles (avg 9.3 us)
+17:19:55:264 -> cycle 24 [MUTEX]: T1 latency=456 ms | T2 response=1006 ms | LED ON@48556 OFF@49056
+17:19:55:268 ->  blocked in IPC (n/total/max ms): T1 25/11441/521 | T2 25/5041/265 | T3 0/0/0
+17:19:55:276 ->  log: Task1 blocked 455 ms (resumed at tick 48556)
+17:19:55:279 ->  log: Task2 blocked 199 ms (resumed at tick 49056)
+17:19:55:283 ->  logging cost: calls=50 avg=135 cycles max=136 cycles
+17:19:55:291 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=447/447/447 cycles (avg 9.3 us)
+17:19:57:263 -> cycle 25 [MUTEX]: T1 latency=456 ms | T2 response=1006 ms | LED ON@50556 OFF@51056
+17:19:57:268 ->  blocked in IPC (n/total/max ms): T1 26/11896/521 | T2 26/5240/265 | T3 0/0/0
+17:19:57:274 ->  log: Task1 blocked 455 ms (resumed at tick 50556)
+17:19:57:277 ->  log: Task2 blocked 199 ms (resumed at tick 51056)
+17:19:57:285 ->  logging cost: calls=52 avg=135 cycles max=136 cycles
+17:19:57:288 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=447/447/447 cycles (avg 9.3 us)
+17:19:59:262 -> cycle 26 [MUTEX]: T1 latency=456 ms | T2 response=1006 ms | LED ON@52556 OFF@53056
+17:19:59:267 ->  blocked in IPC (n/total/max ms): T1 27/12351/521 | T2 27/5439/265 | T3 0/0/0
+17:19:59:276 ->  log: Task1 blocked 455 ms (resumed at tick 52556)
+17:19:59:279 ->  log: Task2 blocked 199 ms (resumed at tick 53056)
+17:19:59:282 ->  logging cost: calls=54 avg=135 cycles max=136 cycles
+17:19:59:288 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=447/447/447 cycles (avg 9.3 us)
+17:20:01:262 -> cycle 27 [MUTEX]: T1 latency=456 ms | T2 response=1006 ms | LED ON@54556 OFF@55056
+17:20:01:266 ->  blocked in IPC (n/total/max ms): T1 28/12806/521 | T2 28/5638/265 | T3 0/0/0
+17:20:01:275 ->  log: Task1 blocked 455 ms (resumed at tick 54556)
+17:20:01:278 ->  log: Task2 blocked 199 ms (resumed at tick 55056)
+17:20:01:282 ->  logging cost: calls=56 avg=135 cycles max=136 cycles
+17:20:01:289 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=447/447/447 cycles (avg 9.3 us)
+17:20:03:261 -> cycle 28 [MUTEX]: T1 latency=456 ms | T2 response=1006 ms | LED ON@56556 OFF@57056
+17:20:03:267 ->  blocked in IPC (n/total/max ms): T1 29/13261/521 | T2 29/5837/265 | T3 0/0/0
+17:20:03:277 ->  log: Task1 blocked 455 ms (resumed at tick 56556)
+17:20:03:277 ->  log: Task2 blocked 199 ms (resumed at tick 57056)
+17:20:03:282 ->  logging cost: calls=58 avg=135 cycles max=136 cycles
+17:20:03:287 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=447/447/447 cycles (avg 9.3 us)
+17:20:05:261 -> cycle 29 [MUTEX]: T1 latency=456 ms | T2 response=1006 ms | LED ON@58556 OFF@59056
+17:20:05:266 ->  blocked in IPC (n/total/max ms): T1 30/13716/521 | T2 30/6036/265 | T3 0/0/0
+17:20:05:276 ->  log: Task1 blocked 455 ms (resumed at tick 58556)
+17:20:05:278 ->  log: Task2 blocked 199 ms (resumed at tick 59056)
+17:20:05:281 ->  logging cost: calls=60 avg=135 cycles max=136 cycles
+17:20:05:287 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=447/447/447 cycles (avg 9.3 us)
+17:20:07:261 -> cycle 30 [MUTEX]: T1 latency=456 ms | T2 response=1006 ms | LED ON@60556 OFF@61056
+17:20:07:266 ->  blocked in IPC (n/total/max ms): T1 31/14171/521 | T2 31/6235/265 | T3 0/0/0
+17:20:07:273 ->  log: Task1 blocked 455 ms (resumed at tick 60556)
+17:20:07:276 ->  log: Task2 blocked 199 ms (resumed at tick 61056)
+17:20:07:281 ->  logging cost: calls=62 avg=135 cycles max=136 cycles
+17:20:07:287 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=447/447/447 cycles (avg 9.3 us)
+17:20:09:260 -> cycle 31 [MUTEX]: T1 latency=456 ms | T2 response=1006 ms | LED ON@62556 OFF@63056
+17:20:09:268 ->  blocked in IPC (n/total/max ms): T1 32/14626/521 | T2 32/6434/265 | T3 0/0/0
+17:20:09:274 ->  log: Task1 blocked 455 ms (resumed at tick 62556)
+17:20:09:276 ->  log: Task2 blocked 199 ms (resumed at tick 63056)
+17:20:09:281 ->  logging cost: calls=64 avg=135 cycles max=136 cycles
+17:20:09:289 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=447/447/447 cycles (avg 9.3 us)
+17:20:11:260 -> cycle 32 [MUTEX]: T1 latency=456 ms | T2 response=1006 ms | LED ON@64556 OFF@65056
+17:20:11:266 ->  blocked in IPC (n/total/max ms): T1 33/15081/521 | T2 33/6633/265 | T3 0/0/0
+17:20:11:273 ->  log: Task1 blocked 455 ms (resumed at tick 64556)
+17:20:11:275 ->  log: Task2 blocked 199 ms (resumed at tick 65056)
+17:20:11:280 ->  logging cost: calls=66 avg=135 cycles max=136 cycles
+17:20:11:286 ->  IPC cost per LED access (uncontended, n=100): min/avg/max=447/447/447 cycles (avg 9.3 us)
+---- Closed the serial port /dev/ttyUSB0 ----
+
+
+
+

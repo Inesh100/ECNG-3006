@@ -1,0 +1,299 @@
+17:02:19:039 -> cycle 0: T1 latency=284 ms | T2 response=1186 ms | LED ON@384 OFF@1236
+17:02:19:045 ->  blocked on mutex (n/total/max ms): T1 1/284/284 | T2 0/0/0 | T3 0/0/0
+17:02:19:049 ->  log: Task1 blocked 284 ms (resumed at tick 384)
+17:02:19:054 ->  logging cost: calls=1 avg=136 cycles max=136 cycles
+17:02:21:041 -> cycle 1: T1 latency=251 ms | T2 response=1153 ms | LED ON@2351 OFF@3203
+17:02:21:045 ->  blocked on mutex (n/total/max ms): T1 2/535/284 | T2 0/0/0 | T3 0/0/0
+17:02:21:052 ->  log: Task1 blocked 251 ms (resumed at tick 2351)
+17:02:21:056 ->  logging cost: calls=2 avg=135 cycles max=136 cycles
+17:02:23:039 -> cycle 2: T1 latency=251 ms | T2 response=1153 ms | LED ON@4351 OFF@5203
+17:02:23:050 ->  blocked on mutex (n/total/max ms): T1 3/786/284 | T2 0/0/0 | T3 0/0/0
+17:02:23:050 ->  log: Task1 blocked 251 ms (resumed at tick 4351)
+17:02:23:054 ->  logging cost: calls=3 avg=135 cycles max=136 cycles
+17:02:25:038 -> cycle 3: T1 latency=251 ms | T2 response=1153 ms | LED ON@6351 OFF@7203
+17:02:25:044 ->  blocked on mutex (n/total/max ms): T1 4/1037/284 | T2 0/0/0 | T3 0/0/0
+17:02:25:049 ->  log: Task1 blocked 251 ms (resumed at tick 6351)
+17:02:25:054 ->  logging cost: calls=4 avg=135 cycles max=136 cycles
+17:02:27:039 -> cycle 4: T1 latency=251 ms | T2 response=1153 ms | LED ON@8351 OFF@9203
+17:02:27:044 ->  blocked on mutex (n/total/max ms): T1 5/1288/284 | T2 0/0/0 | T3 0/0/0
+17:02:27:049 ->  log: Task1 blocked 251 ms (resumed at tick 8351)
+17:02:27:055 ->  logging cost: calls=5 avg=135 cycles max=136 cycles
+17:02:29:038 -> cycle 5: T1 latency=251 ms | T2 response=1153 ms | LED ON@10351 OFF@11203
+17:02:29:046 ->  blocked on mutex (n/total/max ms): T1 6/1539/284 | T2 0/0/0 | T3 0/0/0
+17:02:29:051 ->  log: Task1 blocked 251 ms (resumed at tick 10351)
+17:02:29:053 ->  logging cost: calls=6 avg=135 cycles max=136 cycles
+17:02:31:038 -> cycle 6: T1 latency=251 ms | T2 response=1153 ms | LED ON@12351 OFF@13203
+17:02:31:047 ->  blocked on mutex (n/total/max ms): T1 7/1790/284 | T2 0/0/0 | T3 0/0/0
+17:02:31:047 ->  log: Task1 blocked 251 ms (resumed at tick 12351)
+17:02:31:053 ->  logging cost: calls=7 avg=135 cycles max=136 cycles
+17:02:33:037 -> cycle 7: T1 latency=251 ms | T2 response=1153 ms | LED ON@14351 OFF@15203
+17:02:33:043 ->  blocked on mutex (n/total/max ms): T1 8/2041/284 | T2 0/0/0 | T3 0/0/0
+17:02:33:048 ->  log: Task1 blocked 251 ms (resumed at tick 14351)
+17:02:33:052 ->  logging cost: calls=8 avg=135 cycles max=136 cycles
+17:02:35:038 -> cycle 8: T1 latency=251 ms | T2 response=1153 ms | LED ON@16351 OFF@17203
+17:02:35:043 ->  blocked on mutex (n/total/max ms): T1 9/2292/284 | T2 0/0/0 | T3 0/0/0
+17:02:35:048 ->  log: Task1 blocked 251 ms (resumed at tick 16351)
+17:02:35:053 ->  logging cost: calls=9 avg=135 cycles max=136 cycles
+17:02:37:037 -> cycle 9: T1 latency=251 ms | T2 response=1153 ms | LED ON@18351 OFF@19203
+17:02:37:043 ->  blocked on mutex (n/total/max ms): T1 10/2543/284 | T2 0/0/0 | T3 0/0/0
+17:02:37:048 ->  log: Task1 blocked 251 ms (resumed at tick 18351)
+17:02:37:053 ->  logging cost: calls=10 avg=135 cycles max=136 cycles
+17:02:39:037 -> cycle 10: T1 latency=251 ms | T2 response=1153 ms | LED ON@20351 OFF@21203
+17:02:39:042 ->  blocked on mutex (n/total/max ms): T1 11/2794/284 | T2 0/0/0 | T3 0/0/0
+17:02:39:048 ->  log: Task1 blocked 251 ms (resumed at tick 20351)
+17:02:39:053 ->  logging cost: calls=11 avg=135 cycles max=136 cycles
+17:02:41:036 -> cycle 11: T1 latency=251 ms | T2 response=1153 ms | LED ON@22351 OFF@23203
+17:02:41:042 ->  blocked on mutex (n/total/max ms): T1 12/3045/284 | T2 0/0/0 | T3 0/0/0
+17:02:41:046 ->  log: Task1 blocked 251 ms (resumed at tick 22351)
+17:02:41:051 ->  logging cost: calls=12 avg=135 cycles max=136 cycles
+17:02:43:036 -> cycle 12: T1 latency=251 ms | T2 response=1153 ms | LED ON@24351 OFF@25203
+17:02:43:041 ->  blocked on mutex (n/total/max ms): T1 13/3296/284 | T2 0/0/0 | T3 0/0/0
+17:02:43:049 ->  log: Task1 blocked 251 ms (resumed at tick 24351)
+17:02:43:052 ->  logging cost: calls=13 avg=135 cycles max=136 cycles
+17:02:45:036 -> cycle 13: T1 latency=251 ms | T2 response=1153 ms | LED ON@26351 OFF@27203
+17:02:45:042 ->  blocked on mutex (n/total/max ms): T1 14/3547/284 | T2 0/0/0 | T3 0/0/0
+17:02:45:049 ->  log: Task1 blocked 251 ms (resumed at tick 26351)
+17:02:45:051 ->  logging cost: calls=14 avg=135 cycles max=136 cycles
+17:02:47:038 -> cycle 14: T1 latency=251 ms | T2 response=1153 ms | LED ON@28351 OFF@29203
+17:02:47:041 ->  blocked on mutex (n/total/max ms): T1 15/3798/284 | T2 0/0/0 | T3 0/0/0
+17:02:47:047 ->  log: Task1 blocked 251 ms (resumed at tick 28351)
+17:02:47:052 ->  logging cost: calls=15 avg=135 cycles max=136 cycles
+17:02:49:034 -> cycle 15: T1 latency=251 ms | T2 response=1153 ms | LED ON@30351 OFF@31203
+17:02:49:039 ->  blocked on mutex (n/total/max ms): T1 16/4049/284 | T2 0/0/0 | T3 0/0/0
+17:02:49:045 ->  log: Task1 blocked 251 ms (resumed at tick 30351)
+17:02:49:050 ->  logging cost: calls=16 avg=135 cycles max=136 cycles
+17:02:51:036 -> cycle 16: T1 latency=251 ms | T2 response=1153 ms | LED ON@32351 OFF@33203
+17:02:51:043 ->  blocked on mutex (n/total/max ms): T1 17/4300/284 | T2 0/0/0 | T3 0/0/0
+17:02:51:047 ->  log: Task1 blocked 251 ms (resumed at tick 32351)
+17:02:51:053 ->  logging cost: calls=17 avg=135 cycles max=136 cycles
+17:02:53:036 -> cycle 17: T1 latency=251 ms | T2 response=1153 ms | LED ON@34351 OFF@35203
+17:02:53:040 ->  blocked on mutex (n/total/max ms): T1 18/4551/284 | T2 0/0/0 | T3 0/0/0
+17:02:53:045 ->  log: Task1 blocked 251 ms (resumed at tick 34351)
+17:02:53:051 ->  logging cost: calls=18 avg=135 cycles max=136 cycles
+17:02:55:035 -> cycle 18: T1 latency=251 ms | T2 response=1153 ms | LED ON@36351 OFF@37203
+17:02:55:045 ->  blocked on mutex (n/total/max ms): T1 19/4802/284 | T2 0/0/0 | T3 0/0/0
+17:02:55:045 ->  log: Task1 blocked 251 ms (resumed at tick 36351)
+17:02:55:050 ->  logging cost: calls=19 avg=135 cycles max=136 cycles
+17:02:57:034 -> cycle 19: T1 latency=251 ms | T2 response=1153 ms | LED ON@38351 OFF@39203
+17:02:57:041 ->  blocked on mutex (n/total/max ms): T1 20/5053/284 | T2 0/0/0 | T3 0/0/0
+17:02:57:047 ->  log: Task1 blocked 251 ms (resumed at tick 38351)
+17:02:57:051 ->  logging cost: calls=20 avg=135 cycles max=136 cycles
+17:02:59:033 -> cycle 20: T1 latency=251 ms | T2 response=1153 ms | LED ON@40351 OFF@41203
+17:02:59:038 ->  blocked on mutex (n/total/max ms): T1 21/5304/284 | T2 0/0/0 | T3 0/0/0
+17:02:59:044 ->  log: Task1 blocked 251 ms (resumed at tick 40351)
+17:02:59:049 ->  logging cost: calls=21 avg=135 cycles max=136 cycles
+17:03:01:035 -> cycle 21: T1 latency=251 ms | T2 response=1153 ms | LED ON@42351 OFF@43203
+17:03:01:040 ->  blocked on mutex (n/total/max ms): T1 22/5555/284 | T2 0/0/0 | T3 0/0/0
+17:03:01:045 ->  log: Task1 blocked 251 ms (resumed at tick 42351)
+17:03:01:051 ->  logging cost: calls=22 avg=135 cycles max=136 cycles
+17:03:03:038 -> cycle 22: T1 latency=251 ms | T2 response=1153 ms | LED ON@44351 OFF@45203
+17:03:03:038 ->  blocked on mutex (n/total/max ms): T1 23/5806/284 | T2 0/0/0 | T3 0/0/0
+17:03:03:043 ->  log: Task1 blocked 251 ms (resumed at tick 44351)
+17:03:03:049 ->  logging cost: calls=23 avg=135 cycles max=136 cycles
+17:03:06:108 -> cycle 23: T1 latency=251 ms | T2 response=1153 ms | LED ON@46351 OFF@47203
+17:03:06:108 ->  blocked on mutex (n/total/max ms): T1 24/6057/284 | T2 0/0/0 | T3 0/0/0
+17:03:06:108 ->  log: Task1 blocked 251 ms (resumed at tick 46351)
+17:03:06:108 ->  logging cost: calls=24 avg=135 cycles max=136 cycles
+17:03:07:032 -> cycle 24: T1 latency=251 ms | T2 response=1153 ms | LED ON@48351 OFF@49203
+17:03:07:037 ->  blocked on mutex (n/total/max ms): T1 25/6308/284 | T2 0/0/0 | T3 0/0/0
+17:03:07:045 ->  log: Task1 blocked 251 ms (resumed at tick 48351)
+17:03:07:049 ->  logging cost: calls=25 avg=135 cycles max=136 cycles
+17:03:09:049 -> cycle 25: T1 latency=251 ms | T2 response=1153 ms | LED ON@50351 OFF@51203
+17:03:09:049 ->  blocked on mutex (n/total/max ms): T1 26/6559/284 | T2 0/0/0 | T3 0/0/0
+17:03:09:051 ->  log: Task1 blocked 251 ms (resumed at tick 50351)
+17:03:09:051 ->  logging cost: calls=26 avg=135 cycles max=136 cycles
+17:03:11:045 -> cycle 26: T1 latency=251 ms | T2 response=1153 ms | LED ON@52351 OFF@53203
+17:03:11:045 ->  blocked on mutex (n/total/max ms): T1 27/6810/284 | T2 0/0/0 | T3 0/0/0
+17:03:11:045 ->  log: Task1 blocked 251 ms (resumed at tick 52351)
+17:03:11:048 ->  logging cost: calls=27 avg=135 cycles max=136 cycles
+17:03:13:032 -> cycle 27: T1 latency=251 ms | T2 response=1153 ms | LED ON@54351 OFF@55203
+17:03:13:036 ->  blocked on mutex (n/total/max ms): T1 28/7061/284 | T2 0/0/0 | T3 0/0/0
+17:03:13:041 ->  log: Task1 blocked 251 ms (resumed at tick 54351)
+17:03:13:047 ->  logging cost: calls=28 avg=135 cycles max=136 cycles
+17:03:15:033 -> cycle 28: T1 latency=251 ms | T2 response=1153 ms | LED ON@56351 OFF@57203
+17:03:15:038 ->  blocked on mutex (n/total/max ms): T1 29/7312/284 | T2 0/0/0 | T3 0/0/0
+17:03:15:043 ->  log: Task1 blocked 251 ms (resumed at tick 56351)
+17:03:15:048 ->  logging cost: calls=29 avg=135 cycles max=136 cycles
+17:03:17:064 -> cycle 29: T1 latency=251 ms | T2 response=1153 ms | LED ON@58351 OFF@59203
+17:03:17:064 ->  blocked on mutex (n/total/max ms): T1 30/7563/284 | T2 0/0/0 | T3 0/0/0
+17:03:17:064 ->  log: Task1 blocked 251 ms (resumed at tick 58351)
+17:03:17:064 ->  logging cost: calls=30 avg=135 cycles max=136 cycles
+17:03:20:282 -> cycle 30: T1 latency=251 ms | T2 response=1153 ms | LED ON@60351 OFF@61203
+17:03:20:282 ->  blocked on mutex (n/total/max ms): T1 31/7814/284 | T2 0/0/0 | T3 0/0/0
+17:03:20:282 ->  log: Task1 blocked 251 ms (resumed at tick 60351)
+17:03:20:282 ->  logging cost: calls=31 avg=135 cycles max=136 cycles
+17:03:21:127 -> cycle 31: T1 latency=251 ms | T2 response=1153 ms | LED ON@62351 OFF@63203
+17:03:21:127 ->  blocked on mutex (n/total/max ms): T1 32/8065/284 | T2 0/0/0 | T3 0/0/0
+17:03:21:127 ->  log: Task1 blocked 251 ms (resumed at tick 62351)
+17:03:21:127 ->  logging cost: calls=32 avg=135 cycles max=136 cycles
+17:03:32:843 -> Q4 logging | priorities T1=1 T2=1 T3=1 | preempt=1 | tick_hz=1000 | calChunks=109
+17:03:34:465 -> cycle 0: T1 latency=523 ms | T2 response=1073 ms | LED ON@623 OFF@1123
+17:03:34:465 ->  blocked on mutex (n/total/max ms): T1 1/522/522 | T2 1/267/267 | T3 0/0/0
+17:03:34:465 ->  log: Task1 blocked 522 ms (resumed at tick 623)
+17:03:34:468 ->  log: Task2 blocked 267 ms (resumed at tick 1123)
+17:03:34:468 ->  logging cost: calls=2 avg=135 cycles max=135 cycles
+17:03:36:417 -> cycle 1: T1 latency=456 ms | T2 response=1006 ms | LED ON@2556 OFF@3056
+17:03:36:422 ->  blocked on mutex (n/total/max ms): T1 2/977/522 | T2 2/466/267 | T3 0/0/0
+17:03:36:426 ->  log: Task1 blocked 455 ms (resumed at tick 2556)
+17:03:36:432 ->  log: Task2 blocked 199 ms (resumed at tick 3056)
+17:03:36:435 ->  logging cost: calls=4 avg=134 cycles max=135 cycles
+17:03:38:419 -> cycle 2: T1 latency=456 ms | T2 response=1006 ms | LED ON@4556 OFF@5056
+17:03:38:425 ->  blocked on mutex (n/total/max ms): T1 3/1432/522 | T2 3/665/267 | T3 0/0/0
+17:03:38:429 ->  log: Task1 blocked 455 ms (resumed at tick 4556)
+17:03:38:433 ->  log: Task2 blocked 199 ms (resumed at tick 5056)
+17:03:38:436 ->  logging cost: calls=6 avg=134 cycles max=135 cycles
+17:03:40:416 -> cycle 3: T1 latency=456 ms | T2 response=1006 ms | LED ON@6556 OFF@7056
+17:03:40:422 ->  blocked on mutex (n/total/max ms): T1 4/1887/522 | T2 4/864/267 | T3 0/0/0
+17:03:40:427 ->  log: Task1 blocked 455 ms (resumed at tick 6556)
+17:03:40:433 ->  log: Task2 blocked 199 ms (resumed at tick 7056)
+17:03:40:434 ->  logging cost: calls=8 avg=134 cycles max=135 cycles
+17:03:42:417 -> cycle 4: T1 latency=456 ms | T2 response=1006 ms | LED ON@8556 OFF@9056
+17:03:42:421 ->  blocked on mutex (n/total/max ms): T1 5/2342/522 | T2 5/1063/267 | T3 0/0/0
+17:03:42:426 ->  log: Task1 blocked 455 ms (resumed at tick 8556)
+17:03:42:431 ->  log: Task2 blocked 199 ms (resumed at tick 9056)
+17:03:42:434 ->  logging cost: calls=10 avg=134 cycles max=135 cycles
+17:03:44:417 -> cycle 5: T1 latency=456 ms | T2 response=1006 ms | LED ON@10556 OFF@11056
+17:03:44:421 ->  blocked on mutex (n/total/max ms): T1 6/2797/522 | T2 6/1262/267 | T3 0/0/0
+17:03:44:426 ->  log: Task1 blocked 455 ms (resumed at tick 10556)
+17:03:44:432 ->  log: Task2 blocked 199 ms (resumed at tick 11056)
+17:03:44:436 ->  logging cost: calls=12 avg=134 cycles max=135 cycles
+17:03:46:417 -> cycle 6: T1 latency=456 ms | T2 response=1006 ms | LED ON@12556 OFF@13056
+17:03:46:421 ->  blocked on mutex (n/total/max ms): T1 7/3252/522 | T2 7/1461/267 | T3 0/0/0
+17:03:46:428 ->  log: Task1 blocked 455 ms (resumed at tick 12556)
+17:03:46:432 ->  log: Task2 blocked 199 ms (resumed at tick 13056)
+17:03:46:437 ->  logging cost: calls=14 avg=134 cycles max=135 cycles
+17:03:48:416 -> cycle 7: T1 latency=456 ms | T2 response=1006 ms | LED ON@14556 OFF@15056
+17:03:48:421 ->  blocked on mutex (n/total/max ms): T1 8/3707/522 | T2 8/1660/267 | T3 0/0/0
+17:03:48:426 ->  log: Task1 blocked 455 ms (resumed at tick 14556)
+17:03:48:431 ->  log: Task2 blocked 199 ms (resumed at tick 15056)
+17:03:48:436 ->  logging cost: calls=16 avg=134 cycles max=135 cycles
+17:03:50:415 -> cycle 8: T1 latency=456 ms | T2 response=1006 ms | LED ON@16556 OFF@17056
+17:03:50:421 ->  blocked on mutex (n/total/max ms): T1 9/4162/522 | T2 9/1859/267 | T3 0/0/0
+17:03:50:427 ->  log: Task1 blocked 455 ms (resumed at tick 16556)
+17:03:50:430 ->  log: Task2 blocked 199 ms (resumed at tick 17056)
+17:03:50:438 ->  logging cost: calls=18 avg=134 cycles max=135 cycles
+17:03:52:415 -> cycle 9: T1 latency=456 ms | T2 response=1006 ms | LED ON@18556 OFF@19056
+17:03:52:420 ->  blocked on mutex (n/total/max ms): T1 10/4617/522 | T2 10/2058/267 | T3 0/0/0
+17:03:52:428 ->  log: Task1 blocked 455 ms (resumed at tick 18556)
+17:03:52:435 ->  log: Task2 blocked 199 ms (resumed at tick 19056)
+17:03:52:436 ->  logging cost: calls=20 avg=134 cycles max=135 cycles
+17:03:54:416 -> cycle 10: T1 latency=456 ms | T2 response=1006 ms | LED ON@20556 OFF@21056
+17:03:54:420 ->  blocked on mutex (n/total/max ms): T1 11/5072/522 | T2 11/2257/267 | T3 0/0/0
+17:03:54:432 ->  log: Task1 blocked 455 ms (resumed at tick 20556)
+17:03:54:432 ->  log: Task2 bloc 199 ms (resumed at tick 21056)
+17:03:54:437 ->  logging cost: calls=22 avg=134 cycles max=135 cycles
+17:03:56:415 -> cycle 11: T1 latency=456 ms | T2 response=1006 ms | LED ON@22556 OFF@23056
+17:03:56:421 ->  blocked on mutex (n/total/max ms): T1 12/5527/522 | T2 12/2456/267 | T3 0/0/0
+17:03:56:426 ->  log: Task1 blocked 455 ms (resumed at tick 22556)
+17:03:56:430 ->  log: Task2 blocked 199 ms (resumed at tick 23056)
+17:03:56:435 ->  logging cost: calls=24 avg=134 cycles max=135 cycles
+17:03:58:414 -> cycle 12: T1 latency=456 ms | T2 response=1006 ms | LED ON@24556 OFF@25056
+17:03:58:422 ->  blocked on mutex (n/total/max ms): T1 13/5982/522 | T2 13/2655/267 | T3 0/0/0
+17:03:58:425 ->  log: Task1 blocked 455 ms (resumed at tick 24556)
+17:03:58:429 ->  log: Task2 blocked 199 ms (resumed at tick 25056)
+17:03:58:437 ->  logging cost: calls=26 avg=134 cycles max=135 cycles
+17:04:00:415 -> cycle 13: T1 latency=456 ms | T2 response=1006 ms | LED ON@26556 OFF@27056
+17:04:00:420 ->  blocked on mutex (n/total/max ms): T1 14/6437/522 | T2 14/2854/267 | T3 0/0/0
+17:04:00:425 ->  log: Task1 blocked 455 ms (resumed at tick 26556)
+17:04:00:430 ->  log: Task2 blocked 199 ms (resumed at tick 27056)
+17:04:00:434 ->  logging cost: calls=28 avg=134 cycles max=135 cycles
+17:04:02:414 -> cycle 14: T1 latency=456 ms | T2 response=1006 ms | LED ON@28556 OFF@29056
+17:04:02:418 ->  blocked on mutex (n/total/max ms): T1 15/6892/522 | T2 15/3053/267 | T3 0/0/0
+17:04:02:424 ->  log: Task1 blocked 455 ms (resumed at tick 28556)
+17:04:02:429 ->  log: Task2 blocked 199 ms (resumed at tick 29056)
+17:04:02:434 ->  logging cost: calls=30 avg=134 cycles max=135 cycles
+17:04:04:414 -> cycle 15: T1 latency=456 ms | T2 response=1006 ms | LED ON@30556 OFF@31056
+17:04:04:419 ->  blocked on mutex (n/total/max ms): T1 16/7347/522 | T2 16/3252/267 | T3 0/0/0
+17:04:04:423 ->  log: Task1 blocked 455 ms (resumed at tick 30556)
+17:04:04:431 ->  log: Task2 blocked 199 ms (resumed at tick 31056)
+17:04:04:434 ->  logging cost: calls=32 avg=134 cycles max=135 cycles
+17:04:06:413 -> cycle 16: T1 latency=456 ms | T2 response=1006 ms | LED ON@32556 OFF@33056
+17:04:06:419 ->  blocked on mutex (n/total/max ms): T1 17/7802/522 | T2 17/3451/267 | T3 0/0/0
+17:04:06:422 ->  log: Task1 blocked 455 ms (resumed at tick 32556)
+17:04:06:428 ->  log: Task2 blocked 199 ms (resumed at tick 33056)
+17:04:06:433 ->  logging cost: calls=34 avg=134 cycles max=135 cycles
+17:04:08:413 -> cycle 17: T1 latency=456 ms | T2 response=1006 ms | LED ON@34556 OFF@35056
+17:04:08:418 ->  blocked on mutex (n/total/max ms): T1 18/8257/522 | T2 18/3650/267 | T3 0/0/0
+17:04:08:423 ->  log: Task1 blocked 455 ms (resumed at tick 34556)
+17:04:08:428 ->  log: Task2 blocked 199 ms (resumed at tick 35056)
+17:04:08:434 ->  logging cost: calls=36 avg=134 cycles max=135 cycles
+17:04:10:412 -> cycle 18: T1 latency=456 ms | T2 response=1006 ms | LED ON@36556 OFF@37056
+17:04:10:418 ->  blocked on mutex (n/total/max ms): T1 19/8712/522 | T2 19/3849/267 | T3 0/0/0
+17:04:10:422 ->  log: Task1 blocked 455 ms (resumed at tick 36556)
+17:04:10:428 ->  log: Task2 blocked 199 ms (resumed at tick 37056)
+17:04:10:434 ->  logging cost: calls=38 avg=134 cycles max=135 cycles
+17:04:12:413 -> cycle 19: T1 latency=456 ms | T2 response=1006 ms | LED ON@38556 OFF@39056
+17:04:12:419 ->  blocked on mutex (n/total/max ms): T1 20/9167/522 | T2 20/4048/267 | T3 0/0/0
+17:04:12:423 ->  log: Task1 blocked 455 ms (resumed at tick 38556)
+17:04:12:428 ->  log: Task2 blocked 199 ms (resumed at tick 39056)
+17:04:12:432 ->  logging cost: calls=40 avg=134 cycles max=135 cycles
+17:04:14:414 -> cycle 20: T1 latency=456 ms | T2 response=1006 ms | LED ON@40556 OFF@41056
+17:04:14:419 ->  blocked on mutex (n/total/max ms): T1 21/9622/522 | T2 21/4247/267 | T3 0/0/0
+17:04:14:422 ->  log: Task1 blocked 455 ms (resumed at tick 40556)
+17:04:14:427 ->  log: Task2 blocked 199 ms (resumed at tick 41056)
+17:04:14:434 ->  logging cost: calls=42 avg=134 cycles max=135 cycles
+17:04:16:412 -> cycle 21: T1 latency=456 ms | T2 response=1006 ms | LED ON@42556 OFF@43056
+17:04:16:417 ->  blocked on mutex (n/total/max ms): T1 22/10077/522 | T2 22/4446/267 | T3 0/0/0
+17:04:16:422 ->  log: Task1 blocked 455 ms (resumed at tick 42556)
+17:04:16:426 ->  log: Task2 blocked 199 ms (resumed at tick 43056)
+17:04:16:434 ->  logging cost: calls=44 avg=134 cycles max=135 cycles
+17:04:18:412 -> cycle 22: T1 latency=456 ms | T2 response=1006 ms | LED ON@44556 OFF@45056
+17:04:18:416 ->  blocked on mutex (n/total/max ms): T1 23/10532/522 | T2 23/4645/267 | T3 0/0/0
+17:04:18:425 ->  log: Task1 blocked 455 ms (resumed at tick 44556)
+17:04:18:427 ->  log: Task2 blocked 199 ms (resumed at tick 45056)
+17:04:18:432 ->  logging cost: calls=46 avg=134 cycles max=135 cycles
+17:04:20:411 -> cycle 23: T1 latency=456 ms | T2 response=1006 ms | LED ON@46556 OFF@47056
+17:04:20:417 ->  blocked on mutex (n/total/max ms): T1 24/10987/522 | T2 24/4844/267 | T3 0/0/0
+17:04:20:422 ->  log: Task1 blocked 455 ms (resumed at tick 46556)
+17:04:20:427 ->  log: Task2 blocked 199 ms (resumed at tick 47056)
+17:04:20:432 ->  logging cost: calls=48 avg=134 cycles max=135 cycles
+17:04:22:410 -> cycle 24: T1 latency=456 ms | T2 response=1006 ms | LED ON@48556 OFF@49056
+17:04:22:419 ->  blocked on mutex (n/total/max ms): T1 25/11442/522 | T2 25/5043/267 | T3 0/0/0
+17:04:22:422 ->  log: Task1 blocked 455 ms (resumed at tick 48556)
+17:04:22:426 ->  log: Task2 blocked 199 ms (resumed at tick 49056)
+17:04:22:431 ->  logging cost: calls=50 avg=134 cycles max=135 cycles
+17:04:24:410 -> cycle 25: T1 latency=456 ms | T2 response=1006 ms | LED ON@50556 OFF@51056
+17:04:24:416 ->  blocked on mutex (n/total/max ms): T1 26/11897/522 | T2 26/5242/267 | T3 0/0/0
+17:04:24:422 ->  log: Task1 blocked 455 ms (resumed at tick 50556)
+17:04:24:427 ->  log: Task2 blocked 199 ms (resumed at tick 51056)
+17:04:24:431 ->  logging cost: calls=52 avg=134 cycles max=135 cycles
+17:04:26:409 -> cycle 26: T1 latency=456 ms | T2 response=1006 ms | LED ON@52556 OFF@53056
+17:04:26:415 ->  blocked on mutex (n/total/max ms): T1 27/12352/522 | T2 27/5441/267 | T3 0/0/0
+17:04:26:420 ->  log: Task1 blocked 455 ms (resumed at tick 52556)
+17:04:26:425 ->  log: Task2 blocked 199 ms (resumed at tick 53056)
+17:04:26:431 ->  logging cost: calls=54 avg=134 cycles max=135 cycles
+17:04:28:412 -> cycle 27: T1 latency=456 ms | T2 response=1006 ms | LED ON@54556 OFF@55056
+17:04:28:420 ->  blocked on mutex (n/total/max ms): T1 28/12807/522 | T2 28/5640/267 | T3 0/0/0
+17:04:28:422 ->  log: Task1 blocked 455 ms (resumed at tick 54556)
+17:04:28:425 ->  log: Task2 blocked 199 ms (resumed at tick 55056)
+17:04:28:431 ->  logging cost: calls=56 avg=134 cycles max=135 cycles
+17:04:30:410 -> cycle 28: T1 latency=456 ms | T2 response=1006 ms | LED ON@56556 OFF@57056
+17:04:30:414 ->  blocked on mutex (n/total/max ms): T1 29/13262/522 | T2 29/5839/267 | T3 0/0/0
+17:04:30:419 ->  log: Task1 blocked 455 ms (resumed at tick 56556)
+17:04:30:425 ->  log: Task2 blocked 199 ms (resumed at tick 57056)
+17:04:30:430 ->  logging cost: calls=58 avg=134 cycles max=135 cycles
+17:04:32:409 -> cycle 29: T1 latency=456 ms | T2 response=1006 ms | LED ON@58556 OFF@59056
+17:04:32:414 ->  blocked on mutex (n/total/max ms): T1 30/13717/522 | T2 30/6038/267 | T3 0/0/0
+17:04:32:421 ->  log: Task1 blocked 455 ms (resumed at tick 58556)
+17:04:32:425 ->  log: Task2 blocked 199 ms (resumed at tick 59056)
+17:04:32:430 ->  logging cost: calls=60 avg=134 cycles max=135 cycles
+17:04:34:408 -> cycle 30: T1 latency=456 ms | T2 response=1006 ms | LED ON@60556 OFF@61056
+17:04:34:426 ->  blocked on mutex (n/total/max ms): T1 31/14172/522 | T2 31/6237/267 | T3 0/0/0
+17:04:34:426 ->  log: Task1 blocked 455 ms (resumed at tick 60556)
+17:04:34:428 ->  log: Task2 blocked 199 ms (resumed at tick 61056)
+17:04:34:432 ->  logging cost: calls=62 avg=134 cycles max=135 cycles
+17:04:36:409 -> cycle 31: T1 latency=456 ms | T2 response=1006 ms | LED ON@62556 OFF@63056
+17:04:36:414 ->  blocked on mutex (n/total/max ms): T1 32/14627/522 | T2 32/6436/267 | T3 0/0/0
+17:04:36:419 ->  log: Task1 blocked 455 ms (resumed at tick 62556)
+17:04:36:427 ->  log: Task2 blocked 199 ms (resumed at tick 63056)
+17:04:36:429 ->  logging cost: calls=64 avg=134 cycles max=135 cycles
+17:04:38:409 -> cycle 32: T1 latency=456 ms | T2 response=1006 ms | LED ON@64556 OFF@65056
+17:04:38:412 ->  blocked on mutex (n/total/max ms): T1 33/15082/522 | T2 33/6635/267 | T3 0/0/0
+17:04:38:418 ->  log: Task1 blocked 455 ms (resumed at tick 64556)
+17:04:38:425 ->  log: Task2 blocked 199 ms (resumed at tick 65056)
+17:04:38:431 ->  logging cost: calls=66 avg=134 cycles max=135 cycles
+17:04:40:411 -> cycle 33: T1 latency=456 ms | T2 response=1006 ms | LED ON@66556 OFF@67056
+17:04:40:414 ->  blocked on mutex (n/total/max ms): T1 34/15537/522 | T2 34/6834/267 | T3 0/0/0
+17:04:40:419 ->  log: Task1 blocked 455 ms (resumed at tick 66556)
+17:04:40:423 ->  log: Task2 blocked 199 ms (resumed at tick 67056)
+17:04:40:430 ->  logging cost: calls=68 avg=134 cycles max=135 cycles
