@@ -52,15 +52,15 @@
 #define IPC_QUEUE  2
 
 #ifndef IPC_MODE            // can also be set from platformio.ini build_flags
-#define IPC_MODE IPC_QUEUE //Switch between IPC_MUTEX and IPC_QUEUE
+#define IPC_MODE IPC_MUTEX  //Switch between IPC_MUTEX and IPC_QUEUE
 #endif
 
 // ---------- Task priorities (higher number = higher priority) ----------
 // EDIT THESE THREE LINES for the two cases:
 //   Case 1 (all same):     1 / 1 / 1
 //   Case 2 (all distinct): 3 / 2 / 1
-static const int PRIO_TASK1 = 3;
-static const int PRIO_TASK2 = 2;
+static const int PRIO_TASK1 = 1;
+static const int PRIO_TASK2 = 1;
 static const int PRIO_TASK3 = 1;
 #if (IPC_MODE == IPC_QUEUE)
 static const int PRIO_GATE  = 4;   // above every application task, so a

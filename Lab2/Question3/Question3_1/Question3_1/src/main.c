@@ -125,13 +125,8 @@ static const char * const EXPERIMENT_NAME[] =
 #define UART_OVERSAMPLING       (16ULL)
 
 #define LED_ON_HEADER_D6        1
-#if LED_ON_HEADER_D6
-#define LED_PORT_GROUP          (0U)      /* Port A */
-#define LED_PIN                 (20U)     /* PA20 = MKR pin D6 */
-#else
 #define LED_PORT_GROUP          (1U)      /* Port B */
 #define LED_PIN                 (8U)      /* PB08 = built-in LED */
-#endif
 #define LED_PIN_MASK            (1UL << LED_PIN)
 
 #define TRACE_PORT_GROUP        (0U)           /* Port A */
